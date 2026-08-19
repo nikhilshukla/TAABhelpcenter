@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account &amp; Preferences — Help Center</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="solv">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="index.html" class="header-logo"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Help Center..." data-hc-search><span class="search-icon">🔍</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        
+        <button class="icon-btn">🔔<span class="badge-dot"></span></button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container" style="max-width:820px; padding-bottom:64px;">
+      <nav class="breadcrumb"><a href="index.html">Help Center</a><span class="sep">/</span><span class="current">Account &amp; Preferences</span></nav>
+      <h1 class="heading-xl" style="margin-bottom:24px;">Account &amp; Preferences</h1>
+
+      <div class="tabs-row" data-tabs>
+        <button class="tab-item active" data-tab-target="notifications">Notifications</button>
+        <button class="tab-item" data-tab-target="saved">Saved &amp; Recent</button>
+        <button class="tab-item" data-tab-target="governance">Team &amp; Governance</button>
+      </div>
+
+      <!-- Notifications Tab -->
+      <div data-tab-panel="notifications" style="padding-top:28px;">
+        <h3 class="heading-s" style="margin-bottom:6px;">Followed Articles</h3>
+        <p class="body-s text-secondary" style="margin-bottom:18px;">You'll be notified when these articles are updated.</p>
+        <div class="card" style="margin-bottom:10px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; padding:16px 20px;">
+            <span class="body-s" style="font-weight:500;">How to Create a Knowledge Base — Insights Studio</span>
+            <label style="display:flex; align-items:center; gap:8px; font-size:13px; color:var(--text-muted);">
+              <input type="checkbox" checked style="accent-color:var(--brand-500); width:16px; height:16px;"> Following
+            </label>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; padding:16px 20px;">
+            <span class="body-s" style="font-weight:500;">Converse — Bot Flow Configuration Guide</span>
+            <label style="display:flex; align-items:center; gap:8px; font-size:13px; color:var(--text-muted);">
+              <input type="checkbox" checked style="accent-color:var(--brand-500); width:16px; height:16px;"> Following
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saved & Recent Tab -->
+      <div data-tab-panel="saved" style="padding-top:28px; display:none;">
+        <h3 class="heading-s" style="margin-bottom:14px;">Bookmarked Articles</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:32px;">
+          <a href="reqease/article.html" class="card card-pad">
+            <div class="badge badge-brand" style="margin-bottom:8px;">Insights Studio</div>
+            <div class="body-s" style="font-weight:600;">How to Approve a Change Request</div>
+          </a>
+          <a href="api-gateway/article.html" class="card card-pad">
+            <div class="badge badge-brand" style="margin-bottom:8px;">Trust Gateway</div>
+            <div class="body-s" style="font-weight:600;">Configuring Rate Limit Policies</div>
+          </a>
+        </div>
+
+        <h3 class="heading-s" style="margin-bottom:14px;">Recently Viewed</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:32px;">
+          <a href="reqease/article.html" class="card card-pad">
+            <div class="badge badge-brand" style="margin-bottom:8px;">Insights Studio</div>
+            <div class="body-s" style="font-weight:600;">How to Create a Knowledge Base</div>
+          </a>
+          <a href="voice-studio/article.html" class="card card-pad">
+            <div class="badge badge-brand" style="margin-bottom:8px;">Converse</div>
+            <div class="body-s" style="font-weight:600;">Setting Up Your First Voice Bot</div>
+          </a>
+        </div>
+
+        <h3 class="heading-s" style="margin-bottom:14px;">Onboarding Progress</h3>
+        <div class="card card-pad">
+          <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+            <span class="body-s" style="font-weight:500;">Getting Started with Insights Studio</span>
+            <span class="caption-m">3 of 5 steps</span>
+          </div>
+          <div style="height:10px; background:var(--n-100); border-radius:999px; overflow:hidden;">
+            <div style="height:100%; width:60%; background:var(--brand-500); border-radius:999px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team & Governance Tab -->
+      <div data-tab-panel="governance" style="padding-top:28px; display:none;">
+        <h3 class="heading-s" style="margin-bottom:6px;">Support Access Designation</h3>
+        <p class="body-s text-secondary" style="margin-bottom:18px;">Designate which team members can escalate to human support.</p>
+        <table class="admin-table" style="margin-bottom:32px;">
+          <thead><tr><th>Name</th><th>Role</th><th>Can Submit Tickets</th></tr></thead>
+          <tbody>
+            <tr><td>Rohan Sharma</td><td>Creator</td><td><input type="checkbox" checked style="accent-color:var(--brand-500); width:16px; height:16px;"></td></tr>
+            <tr><td>Priya Nair</td><td>Requestor</td><td><input type="checkbox" checked style="accent-color:var(--brand-500); width:16px; height:16px;"></td></tr>
+            <tr><td>Arjun Mehta</td><td>Approver</td><td><input type="checkbox" style="accent-color:var(--brand-500); width:16px; height:16px;"></td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="heading-s" style="margin-bottom:14px;">Role-Based Content Filter Settings</h3>
+        <div class="radio-group" style="max-width:400px;">
+          <label class="radio-option"><input type="radio" name="viewmode" checked> <span class="body-s">Show Admin + End User views</span></label>
+          <label class="radio-option"><input type="radio" name="viewmode"> <span class="body-s">Show End User view only</span></label>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="index.html">Help Center Home</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

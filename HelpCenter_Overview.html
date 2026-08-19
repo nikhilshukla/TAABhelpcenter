@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive Help Center Content & Update Strategy — Open the Shop</title>
+    <style>
+        :root {
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-subtle: #f1f5f9;
+            --bg-tint-blue: #eff6ff;
+            --bg-tint-green: #f0fdf4;
+            --bg-tint-amber: #fffbeb;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --border-light: #e2e8f0;
+            --border-medium: #cbd5e1;
+            --accent-blue: #2563eb;
+            --accent-blue-dark: #1e40af;
+            --accent-teal: #0d9488;
+            --accent-amber: #d97706;
+            --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -1px rgba(15, 23, 42, 0.04);
+            --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -2px rgba(15, 23, 42, 0.04);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Executive Masthead */
+        .header-masthead {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f172a 100%);
+            color: #ffffff;
+            padding: 64px 24px 56px 24px;
+            border-bottom: 4px solid var(--accent-blue);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .max-w-7xl {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .masthead-badge {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.25);
+            color: #60a5fa;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            border: 1px solid rgba(96, 165, 250, 0.35);
+            margin-bottom: 16px;
+        }
+
+        .header-masthead h1 {
+            font-size: 2.75rem;
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+
+        .header-masthead p.subtitle {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            max-width: 960px;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        /* Layout Main */
+        .layout-wrapper {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 24px;
+            align-items: start;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            position: sticky;
+            top: 24px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sidebar h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            margin-top: 0;
+        }
+
+        .sidebar nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .sidebar nav ul li {
+            margin-bottom: 12px;
+        }
+
+        .sidebar nav ul li a {
+            display: block;
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: var(--radius-sm);
+            border-left: 3px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .sidebar nav ul li a:hover {
+            background-color: var(--bg-subtle);
+            color: var(--accent-blue);
+        }
+
+        .sidebar nav ul li a.active {
+            background-color: var(--bg-tint-blue);
+            color: var(--accent-blue-dark);
+            border-left-color: var(--accent-blue);
+            font-weight: 700;
+        }
+
+        /* Content Sections */
+        section {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            padding: 48px;
+            margin-bottom: 40px;
+            scroll-margin-top: 24px;
+        }
+
+        h2 {
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 2px solid var(--bg-subtle);
+            padding-bottom: 16px;
+            margin-top: 0;
+        }
+
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 8px;
+            height: 28px;
+            background-color: var(--accent-blue);
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 36px 0 14px 0;
+        }
+
+        h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 24px 0 10px 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 1.02rem;
+        }
+
+        ul, ol {
+            color: var(--text-secondary);
+            margin-left: 24px;
+            margin-bottom: 20px;
+        }
+
+        li { margin-bottom: 8px; }
+
+        /* Grids & Cards */
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; margin: 28px 0; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 28px 0; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 28px 0; }
+
+        .info-card, .step-card, .page-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            position: relative;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+
+        .info-card:hover, .step-card:hover, .page-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--border-medium);
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background-color: var(--bg-subtle);
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            width: fit-content;
+        }
+
+        .card-tag.blue { background-color: #dbeafe; color: #1e40af; }
+        .card-tag.teal { background-color: #d1fae5; color: #065f46; }
+        .card-tag.amber { background-color: #fef3c7; color: #92400e; }
+        
+        .step-badge {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 32px; height: 32px; background-color: var(--accent-blue);
+            color: #ffffff; font-weight: 700; border-radius: 50%; margin-bottom: 16px;
+        }
+        .step-badge.amber { background-color: var(--accent-amber); }
+        .step-badge.teal { background-color: var(--accent-teal); }
+
+        .callout-box {
+            border-left: 4px solid var(--accent-blue); background-color: var(--bg-tint-blue);
+            padding: 20px 24px; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin: 24px 0;
+            border-top: 1px solid #dbeafe; border-right: 1px solid #dbeafe; border-bottom: 1px solid #dbeafe;
+        }
+        .callout-box.amber { border-left-color: var(--accent-amber); background-color: var(--bg-tint-amber); border-color: #fef3c7; }
+        .callout-box.teal { border-left-color: var(--accent-teal); background-color: var(--bg-tint-green); border-color: #dcfce7; }
+        .callout-box h4 { margin-top: 0; margin-bottom: 8px; }
+
+        /* Tables */
+        table {
+            width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 0.94rem;
+            border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden;
+        }
+        th, td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+        th { background-color: var(--bg-subtle); color: var(--text-primary); font-weight: 700; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.6px; }
+        tr:last-child td { border-bottom: none; }
+        tr:hover td { background-color: #f8fafc; }
+
+        .badge {
+            display: inline-block; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; border-radius: 9999px; white-space: nowrap;
+        }
+        .badge.pass { background-color: #dcfce7; color: #15803d; }
+        .badge.warn { background-color: #fef9c3; color: #a16207; }
+        .badge.strict { background-color: #fee2e2; color: #b91c1c; }
+
+        /* Visual SVG Containers */
+        .visual-container {
+            background: var(--bg-subtle); border: 1px solid var(--border-medium); border-radius: var(--radius-md);
+            padding: 36px 24px; margin: 32px 0; text-align: center; overflow-x: auto;
+        }
+        .visual-title { font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-bottom: 18px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .visual-caption { font-size: 0.85rem; color: var(--text-muted); margin-top: 18px; font-style: italic; max-width: 800px; margin-left: auto; margin-right: auto; }
+        svg { max-width: 100%; height: auto; }
+
+        .code-block {
+            background-color: #1e293b; color: #e2e8f0; padding: 20px; border-radius: var(--radius-md);
+            font-family: monospace; white-space: pre-wrap; text-align: left; margin-bottom: 24px; font-size: 0.9rem; overflow-x: auto;
+        }
+
+        /* Interactive Filter Bar */
+        .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 8px 0; }
+        .filter-btn {
+            background-color: var(--bg-alt); border: 1px solid var(--border-color); color: var(--text-muted);
+            padding: 8px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s ease;
+        }
+        .filter-btn:hover, .filter-btn.active { background-color: var(--accent-blue); color: #ffffff; border-color: var(--accent-blue); }
+
+        .page-card-header {
+            background-color: var(--bg-subtle); padding: 16px 24px; display: flex; align-items: center; justify-content: space-between;
+            border-bottom: 1px solid var(--border-light); margin: -24px -24px 24px -24px; border-radius: var(--radius-md) var(--radius-md) 0 0;
+        }
+        .page-card-header h3 { margin: 0; font-size: 1.15rem; }
+
+        @media (max-width: 1024px) {
+            .layout-wrapper { grid-template-columns: 1fr; }
+            .sidebar { position: static; margin-bottom: 24px; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 32px 20px; }
+            .header-masthead { padding: 48px 20px; }
+            .header-masthead h1 { font-size: 2.1rem; }
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+        }
+
+        footer { text-align: center; padding: 48px 24px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.88rem; }
+    </style>
+</head>
+<body>
+
+    <header class="header-masthead">
+        <div class="max-w-7xl">
+            <span class="masthead-badge">Master Documentation • FRD v7 Alignment</span>
+            <h1>Help Center Content Strategy &amp; Governance Playbook</h1>
+            <p class="subtitle">
+                An exhaustive operational framework merging the 60-Second TTV Mandate with a continuous Proactive/Reactive update engine. Designed for the "Open the Shop" SaaS Service Delivery Platform.
+            </p>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <h4>Index</h4>
+            <nav>
+                <ul>
+                    <li><a href="#s1" class="active">1. Proposed Strategy Overview</a></li>
+                    <li><a href="#s2">2. Persona-Driven Strategy</a></li>
+                    <li><a href="#s3">3. SaaS Benchmark Alignment</a></li>
+                    <li><a href="#s4">4. Page-Wise Blueprint</a></li>
+                    <li><a href="#s5">5. Proactive &amp; Reactive Engines</a></li>
+                    <li><a href="#s6">6. Governance Scorecard</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content-main">
+
+            <!-- SECTION 1 -->
+            <section id="s1">
+                <h2>1. Proposed Content Strategy Overview: The 60-Second TTV Engine</h2>
+                <div class="callout-box teal">
+                    <h4>The 60-Second Time-to-Value (TTV) Mandate</h4>
+                    <p>
+                        Every article and navigational component is evaluated against a single question: <strong>"Can the user identify that they are in the right place within 3 seconds, and solve their blocker in under 60 seconds?"</strong> By structuring content into tiered scannable layers, we remove the friction of long-form reading.
+                    </p>
+                </div>
+                <p>
+                    Our Help Center is engineered as an operational deflection engine for the "Open the Shop" Service Delivery SaaS platform. When a customer visits the Help Center, they are experiencing cognitive friction or an active operational blocker. The primary metric of content success is whether the user can confirm they are in the right place within 3 seconds and independently execute a fix in under 60 seconds.
+                </p>
+                <p>
+                    Traditional SaaS knowledge bases fail because they organize content around internal database schemas, obscure role requirements, and let documentation drift out of sync with rapid product releases. Our strategy replaces narrative reading with a <strong>5-Step TTV Operational Framework</strong> that engineers every piece of content for immediate execution, psychological reassurance, and continuous release synchronization:
+                </p>
+
+                <div class="code-block">
+[Customer Blocker / Search Intent] 
+       │
+       ▼
+1. SCANNABILITY          ──► Orient in &lt; 3s via BLUF, Efficacy Banners ("Helped 95%"), &amp; Meta Tags
+2. OUTCOME-DRIVEN IA     ──► Map natural customer vocabulary &amp; symptom terms to H1 headings
+3. 3-TIER CONTENT MODEL  ──► Deliver 15s quick fixes (Tier 1) &amp; 60s walkthroughs (Tier 2, max 10 steps)
+4. FORMAT CLASSIFICATION ──► Match media (text, cropped UI, 10s GIF, tables) to workflow cognitive load
+5. RELEASE SYNC &amp; ENGINE ──► Sync Content Admin Console pipelines with release cycles &amp; iterate on feedback
+       │
+       ▼
+[Resolved in &lt; 60s (Deflection)]
+                </div>
+
+                <h3>The 5-Step TTV Content Execution Framework</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">TTV Pillar</th>
+                            <th style="width: 35%;">Operational Content Mandate</th>
+                            <th style="width: 40%;">Architectural &amp; Copywriting Rules</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1. Structure for Scannability</strong><br><span style="font-size: 0.8rem; font-weight: normal;">(The 3-Second Orientation)</span></td>
+                            <td>Eliminate reading friction and provide immediate psychological reassurance of efficacy.</td>
+                            <td>
+                                • <strong>Efficacy Social Proof Banner:</strong> Display a prominent top-of-page validation banner on the Article Page ("✓ This article helped 95% of users solve their issue") to instantly reassure impatient End Users.<br><br>
+                                • <strong>Meta-Tagged Articles:</strong> Use clear, high-contrast metadata badges at the top of every article ([ 🔒 Role: Tenant Admin • Plan: Enterprise ]) so users self-identify relevance in under 3 seconds without needing interactive tab switchers.<br><br>
+                                • <strong>BLUF (Bottom Line Up Front):</strong> Start with a 1–2 sentence direct resolution summary before any background text.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. Match Search Intent</strong><br><span style="font-size: 0.8rem; font-weight: normal;">(Outcome-Driven IA)</span></td>
+                            <td>Route users from search to solution without forcing them to learn internal product terminology.</td>
+                            <td>
+                                • <strong>Action-First Headings:</strong> Frame H1/H2 titles around tasks ("How to Export Invoices") or symptoms ("Fixing Access Denied Errors") instead of passive nouns ("The Analytics Module").<br><br>
+                                • <strong>Vocabulary Mirroring:</strong> Index customer search synonyms ("Passbook", "Statement") directly to feature articles ("Ledger").<br><br>
+                                • <strong>Zero-Match Ticket Hand-off:</strong> If a search returns zero results on the Search Results Page, surface a direct "Submit a Ticket" button pre-filled with the user's failed query string.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. The 3-Tier Article</strong><br><span style="font-size: 0.8rem; font-weight: normal;">Content Model</span></td>
+                            <td>Satisfy both impatient End Users and thorough Tenant Admins within the exact same page.</td>
+                            <td>
+                                • <strong>Tier 1 (15s Value • BLUF):</strong> A 2-bullet summary, annotated UI reference, or 10-second looping workflow GIF at the very top.<br><br>
+                                • <strong>Tier 2 (60s Value • Walkthrough):</strong> Numbered procedural steps (&lt;ol&gt;) capped at a strict 10-step ceiling. All clickable UI buttons and menu labels are bolded.<br><br>
+                                • <strong>Tier 3 (Deep Dive • Edge Cases):</strong> Bottom accordions addressing common blockers ("Why is Save grayed out?") and Admin RBAC permission matrices.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>4. Solution Format</strong><br><span style="font-size: 0.8rem; font-weight: normal;">Classification Matrix</span></td>
+                            <td>Standardize when to use plain text versus visual media to prevent visual clutter and reduce cognitive load.</td>
+                            <td>
+                                • <strong>Text-Only Pointers:</strong> Standard administrative toggles or single-action settings.<br><br>
+                                • <strong>Cropped Screenshots:</strong> Multi-step navigation where button discovery requires spatial context.<br><br>
+                                • <strong>10-Second Looping GIFs:</strong> Non-linear workflows or multi-screen interactions.<br><br>
+                                • <strong>3-Column Diagnostic Tables:</strong> Error troubleshooting (Symptom → Root Cause → 1-Click Fix).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>5. Release Synchronization</strong><br><span style="font-size: 0.8rem; font-weight: normal;">&amp; Telemetry Pipeline</span></td>
+                            <td>Prevent content drift by locking documentation updates directly into product release iterations.</td>
+                            <td>
+                                • <strong>Pre-Release Pipeline:</strong> Onboarding Specialists and Support Agents audit and stage article drafts in the Content Admin Console's Draft/Review/Publish Pipeline Board prior to product release go-live.<br><br>
+                                • <strong>CSAT Deflection Loop:</strong> Thumbs-down ("No") votes automatically pipe into the Content Admin Console queue for immediate content rewrite.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Strategic Framework: Solution Format Classification Matrix</h3>
+                <p>To prevent visual clutter and ensure media is informative rather than purely decorative, every solution is categorized by cognitive load and workflow complexity before authoring. Technical writers and Support Agents adhere to the following format rules:</p>
+                
+                <div class="filter-bar">
+                    <button class="filter-btn active" onclick="filterMatrix('all', this)">All Formats</button>
+                    <button class="filter-btn" onclick="filterMatrix('text', this)">Text-Only</button>
+                    <button class="filter-btn" onclick="filterMatrix('cropped', this)">Cropped UI</button>
+                    <button class="filter-btn" onclick="filterMatrix('gif', this)">10s GIF</button>
+                    <button class="filter-btn" onclick="filterMatrix('table', this)">3-Column Table</button>
+                </div>
+
+                <table id="matrix-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">Workflow Complexity &amp; Type</th>
+                            <th style="width: 25%;">Mandatory Primary Format</th>
+                            <th style="width: 25%;">Supporting Media &amp; Visual Rule</th>
+                            <th style="width: 25%;">Why It Compresses TTV</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="matrix-row" data-format="text">
+                            <td><strong>Simple Action / Setting Toggle</strong><br><span style="font-size:0.8rem; color:var(--text-muted);">(1–2 steps, e.g., enabling an email alert or renaming a profile)</span></td>
+                            <td><span class="badge pass" style="background:#eff6ff; color:#1e40af;">Text-Only Pointers</span></td>
+                            <td><strong>No screenshots or GIFs permitted.</strong> Use bolded UI element verbs ("Click Settings > Notifications > check *Email Alerts").</td>
+                            <td>Adding visual media to a trivial action slows down scannability and clutters the vertical page layout.</td>
+                        </tr>
+                        <tr class="matrix-row" data-format="cropped">
+                            <td><strong>Standard Procedural Walkthrough</strong><br><span style="font-size:0.8rem; color:var(--text-muted);">(3–10 linear steps, e.g., exporting custom reports or creating an invoice)</span></td>
+                            <td><span class="badge pass" style="background:#f0fdf4; color:#065f46;">Numbered Steps (&lt;ol&gt;)</span></td>
+                            <td><strong>Tightly Cropped UI Screenshots.</strong> Crop directly around the target button or dialog box. Never display the entire 27-inch desktop monitor.</td>
+                            <td>Focuses the reader's eye immediately on the onscreen click target without forcing them to hunt across full-screen images.</td>
+                        </tr>
+                        <tr class="matrix-row" data-format="gif">
+                            <td><strong>Multi-Screen / Dynamic Workflow</strong><br><span style="font-size:0.8rem; color:var(--text-muted);">(Complex interactions across multiple modals or screens)</span></td>
+                            <td><span class="badge pass" style="background:#fffbeb; color:#92400e;">10-Second Looping GIF</span></td>
+                            <td>Place the GIF inside the Tier 1 Quick Fix block at the top of the Article Page, followed by standard numbered steps in Tier 2.</td>
+                            <td>Advanced users grasp spatial relationships and multi-screen transitions in seconds from the loop, bypassing text entirely.</td>
+                        </tr>
+                        <tr class="matrix-row" data-format="table">
+                            <td><strong>Diagnostic &amp; Error Troubleshooting</strong><br><span style="font-size:0.8rem; color:var(--text-muted);">(Debugging error codes, RBAC permission blockers, or failed states)</span></td>
+                            <td><span class="badge pass" style="background:#fef2f2; color:#9f1239;">Structured 3-Column Table</span></td>
+                            <td><strong>Symptom → Root Cause → 1-Click Fix.</strong> Group onscreen symptoms in column 1 and bold explicit fixes in column 3.</td>
+                            <td>Admins scanning by error string (<code>error_403</code>) locate root-cause fixes without reading narrative prose.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section id="s2">
+                <h2>2. Persona-Driven Strategy &amp; Minimizing Time-to-Value</h2>
+                <p>Per the canonical Master Persona Set v1.1, our content strategy is tailored to four primary actors. Each persona approaches the Help Center with a different cognitive state, intent, and primary friction point.</p>
+                
+                <div class="grid-2">
+                    <div class="info-card">
+                        <span class="card-tag blue">CS-07 • End User</span>
+                        <div class="card-title">"I am blocked on a task right now."</div>
+                        <p><strong>Psychology:</strong> Impatient, transactional. Zero interest in background reading.</p>
+                        <ul style="font-size: 0.95rem;">
+                            <li><strong>BLUF:</strong> 1-2 sentence quick-fix at the top.</li>
+                            <li><strong>Action Bolding:</strong> Bold exact button names for 5s scanning.</li>
+                            <li><strong>10-Step Ceiling:</strong> Cap tutorials to prevent fatigue.</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-tag amber">CS-06 • Tenant Admin</span>
+                        <div class="card-title">"Why is this failing for my team?"</div>
+                        <p><strong>Psychology:</strong> Cross-functional troubleshooter diagnosing permission failures.</p>
+                        <ul style="font-size: 0.95rem;">
+                            <li><strong>Role-Adjacency Accordions:</strong> Include "Admin Troubleshooting" blocks.</li>
+                            <li><strong>Access Matrix:</strong> Scannable tables showing feature availability.</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-tag teal">CS-02 • Technical Evaluator</span>
+                        <div class="card-title">"Does this solve our workflow needs?"</div>
+                        <p><strong>Psychology:</strong> Exploring product depth during a trial. Evaluating feasibility.</p>
+                        <ul style="font-size: 0.95rem;">
+                            <li><strong>Use Cases Template:</strong> Mandatory article header defining business scenarios.</li>
+                            <li><strong>Outcome Proof Modules:</strong> Embedded customer success evidence.</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-tag">CS-03 / CS-01 • Buyer &amp; Visitor</span>
+                        <div class="card-title">"Is this platform trustworthy?"</div>
+                        <p><strong>Psychology:</strong> Assessing vendor reliability and support quality before contract sign-off.</p>
+                        <ul style="font-size: 0.95rem;">
+                            <li><strong>Homepage Trust:</strong> Clean branding with zero promotional noise.</li>
+                            <li><strong>Self-Serve Competency:</strong> Clear demonstration of enablement.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>The Three-Tier TTV Reading Architecture</h3>
+                <p>To cater to both impatient End Users and thorough Tenant Admins within the exact same Article Page, we implement a structured three-tier content model:</p>
+                <div class="visual-container">
+                    <svg width="100%" height="auto" viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="170" width="700" height="65" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"></rect>
+                        <text x="80" y="198" fill="#0f172a" font-family="sans-serif" font-weight="bold" font-size="14">TIER 3: EDGE CASES &amp; FAQS</text>
+                        <text x="80" y="218" fill="#475569" font-family="sans-serif" font-size="12">Troubleshooting accordions, RBAC permission matrices, "Why is this grayed out?", and related article links.</text>
+                        <text x="690" y="208" fill="#64748b" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="end">Deep Dive Value</text>
+
+                        <rect x="90" y="95" width="620" height="65" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"></rect>
+                        <text x="120" y="123" fill="#1e40af" font-family="sans-serif" font-weight="bold" font-size="14">TIER 2: STEP-BY-STEP WALKTHROUGH</text>
+                        <text x="120" y="143" fill="#334155" font-family="sans-serif" font-size="12">Numbered procedural instructions (≤10 steps), bolded UI action buttons, and cropped annotated screenshots.</text>
+                        <text x="680" y="133" fill="#2563eb" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="end">&lt; 60 Seconds</text>
+
+                        <rect x="130" y="20" width="540" height="65" rx="8" fill="#f0fdf4" stroke="#0d9488" stroke-width="2.5"></rect>
+                        <text x="160" y="48" fill="#065f46" font-family="sans-serif" font-weight="bold" font-size="14">TIER 1: THE QUICK FIX (BLUF)</text>
+                        <text x="160" y="68" fill="#1e293b" font-family="sans-serif" font-size="12">1-2 sentence direct resolution summary, prerequisite callouts, or 10-second looping workflow GIF.</text>
+                        <text x="640" y="58" fill="#0d9488" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="end">15 Seconds</text>
+                    </svg>
+                    <div class="visual-caption">Figure 2.0: The Three-Tier Information Hierarchy for Maximizing Time-to-Value (TTV)</div>
+                </div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section id="s3">
+                <h2>3. SaaS Industry Benchmark Alignment</h2>
+                <p>Our structural formatting standards synthesize proven documentation methodologies from SaaS industry benchmarks, adapted specifically for a non-developer SaaS application:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">SaaS Benchmark</th>
+                            <th style="width: 25%;">Core Pattern</th>
+                            <th style="width: 30%;">Implementation in UI</th>
+                            <th style="width: 25%;">TTV Impact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Microsoft Learn</strong></td>
+                            <td>Action-First &amp; 10-Step Ceiling</td>
+                            <td>Headings start with verbs (<em>"Export an invoice"</em>). Any workflow &gt;10 steps is split into prerequisite guides.</td>
+                            <td><span class="badge pass">Very High</span> Eliminates cognitive fatigue.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cursor / Mintlify</strong></td>
+                            <td>3-Column Reading Column</td>
+                            <td>Article Page uses Left Sidebar, Center Reading Column (BLUF + Prose), and Right Sticky TOC.</td>
+                            <td><span class="badge pass">High</span> Zero orientation loss while scrolling.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Slack Help Center</strong></td>
+                            <td>Role-Adjacency &amp; Badges</td>
+                            <td>Prerequisite callout boxes at the very top (e.g., <em>"Requires Tenant Admin Role"</em>) + Admin troubleshooting accordions.</td>
+                            <td><span class="badge pass">Very High</span> Prevents End Users from wasting time on admin-gated workflows.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Google Help</strong></td>
+                            <td>Scannable Accordion Lists</td>
+                            <td>Category Page replaces dense card grids with collapsible topic rows revealing plain-text inline article links.</td>
+                            <td><span class="badge pass">Medium</span> Enables scanning 40+ articles in seconds.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- SECTION 4 -->
+            <section id="s4">
+                <h2>4. Page-Wise Content Strategy &amp; User Journey Blueprints</h2>
+                <p>Below is the detailed content strategy and user progression flow across the 8 functional pages of the Help Center, fully aligned with the Functional Requirements Document (FRD v7).</p>
+
+                <div class="grid-2">
+                    <div class="page-card">
+                        <div class="page-card-header">
+                            <h3>Help Center Homepage (Page 1)</h3>
+                            <span class="card-tag blue">Routing Hub</span>
+                        </div>
+                        <p><strong>Layout:</strong> Single-column, centered layout with a welcoming headline, large centered Hero Search Bar, and an evenly spaced 3–4 column Product/Topic Picker Grid below the fold.</p>
+                        <p><strong>Strategy:</strong> Real-time autosuggest (2 chars). Topic cards use plain-language customer workflow terms. Zero Promotional Clutter (Rule XC-03).</p>
+                    </div>
+                    <div class="page-card">
+                        <div class="page-card-header">
+                            <h3>Search Results Page (Page 2)</h3>
+                            <span class="card-tag teal">Wayfinding</span>
+                        </div>
+                        <p><strong>Layout:</strong> Grouped results list with left-side filter rail. Visually segmented into Documentation vs. Knowledge Base Articles.</p>
+                        <p><strong>Strategy:</strong> Action-Titled Snippets highlight bolded query matches. Zero-Match Fallback renders a "Submit a Ticket" button pre-filled with the failed search string.</p>
+                    </div>
+                    <div class="page-card">
+                        <div class="page-card-header">
+                            <h3>Category Landing Page (Page 3)</h3>
+                            <span class="card-tag blue">Discovery</span>
+                        </div>
+                        <p><strong>Layout:</strong> 3-column desktop layout using an Accordion Topic List. Replaces bulky card grids with full-width collapsible rows.</p>
+                        <p><strong>Strategy:</strong> Inline Freshness Indicators next to links. Category FAQ Block answers top 5 questions. Scoped Navigation in the right column for lateral jumping.</p>
+                    </div>
+                    <div class="page-card">
+                        <div class="page-card-header">
+                            <h3>Article Page (Page 4)</h3>
+                            <span class="card-tag teal">Resolution</span>
+                        </div>
+                        <p><strong>Layout:</strong> 3-column layout featuring Left Global Sidebar, Center Reading Column, and Right Sticky On-Page Table of Contents.</p>
+                        <p><strong>Strategy:</strong> Efficacy Social Proof Banner (*"Helped 95%"*). CMS-enforced BLUF summary block upfront. Role-Adjacency Accordions at bottom for Tenant Admins.</p>
+                    </div>
+                </div>
+
+                <div class="visual-container">
+                    <div class="visual-title">End-to-End Customer Help-Seeking Progression</div>
+                    <svg width="100%" height="auto" viewBox="0 0 860 240" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"></path>
+                            </marker>
+                        </defs>
+                        <path d="M 160 120 L 220 70" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" fill="none"></path>
+                        <path d="M 160 120 L 220 170" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" fill="none"></path>
+                        <path d="M 380 70 L 440 120" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" fill="none"></path>
+                        <path d="M 380 170 L 440 120" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" fill="none"></path>
+                        <path d="M 600 120 L 660 70" stroke="#0d9488" stroke-width="2.5" marker-end="url(#arrow)" fill="none"></path>
+                        <path d="M 600 120 L 660 170" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow)" fill="none"></path>
+
+                        <g transform="translate(20, 85)">
+                            <rect x="0" y="0" width="140" height="70" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"></rect>
+                            <text x="70" y="28" fill="#1e40af" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">HOMEPAGE</text>
+                            <text x="70" y="48" fill="#475569" font-family="sans-serif" font-size="11" text-anchor="middle">Hero Search or Grid</text>
+                        </g>
+                        <g transform="translate(230, 35)">
+                            <rect x="0" y="0" width="150" height="70" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"></rect>
+                            <text x="75" y="28" fill="#0f172a" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">SEARCH RESULTS</text>
+                            <text x="75" y="48" fill="#475569" font-family="sans-serif" font-size="11" text-anchor="middle">Action-Titled Results</text>
+                        </g>
+                        <g transform="translate(230, 135)">
+                            <rect x="0" y="0" width="150" height="70" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"></rect>
+                            <text x="75" y="28" fill="#0f172a" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">CATEGORY LANDING</text>
+                            <text x="75" y="48" fill="#475569" font-family="sans-serif" font-size="11" text-anchor="middle">Accordion Topic Scan</text>
+                        </g>
+                        <g transform="translate(450, 85)">
+                            <rect x="0" y="0" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"></rect>
+                            <text x="75" y="28" fill="#1e40af" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">ARTICLE PAGE</text>
+                            <text x="75" y="48" fill="#475569" font-family="sans-serif" font-size="11" text-anchor="middle">3-Tier TTV Execution</text>
+                        </g>
+                        <g transform="translate(670, 35)">
+                            <rect x="0" y="0" width="160" height="70" rx="8" fill="#f0fdf4" stroke="#0d9488" stroke-width="2"></rect>
+                            <text x="80" y="28" fill="#065f46" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">SUCCESS: DEFLECTION</text>
+                            <text x="80" y="48" fill="#0d9488" font-family="sans-serif" font-size="11" text-anchor="middle">Resolved in &lt; 60 Seconds</text>
+                        </g>
+                        <g transform="translate(670, 135)">
+                            <rect x="0" y="0" width="160" height="70" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"></rect>
+                            <text x="80" y="28" fill="#b45309" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle">SUBMIT A TICKET</text>
+                            <text x="80" y="48" fill="#d97706" font-family="sans-serif" font-size="11" text-anchor="middle">Pre-filled Context Passed</text>
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- SECTION 5 -->
+            <section id="s5">
+                <h2>5. The Proactive &amp; Reactive Engine Frameworks</h2>
+                <p>To prevent content drift, documentation governance is split into two complementary engines. <strong>Docs-as-Code (Proactive)</strong> handles anticipated "Happy Path" workflows before release, while the <strong>KCS Solve Loop (Reactive)</strong> autonomously converts unpredicted support friction into deflection assets.</p>
+
+                <!-- Visual Timeline -->
+                <div class="visual-container">
+                    <div class="visual-title">The Unified Content Governance Lifecycle</div>
+                    <svg width="100%" height="auto" viewBox="0 0 860 180" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="80" y1="90" x2="780" y2="90" stroke="#cbd5e1" stroke-width="4"/>
+                        <circle cx="100" cy="90" r="14" fill="#2563eb"/><text x="100" y="95" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">1</text>
+                        <text x="100" y="55" fill="#1e40af" font-family="sans-serif" font-weight="bold" font-size="12" text-anchor="middle">Feature Dev</text><text x="100" y="70" fill="#64748b" font-family="sans-serif" font-size="10" text-anchor="middle">(Proactive)</text>
+                        <circle cx="265" cy="90" r="14" fill="#2563eb"/><text x="265" y="95" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">2</text>
+                        <text x="265" y="130" fill="#1e40af" font-family="sans-serif" font-weight="bold" font-size="12" text-anchor="middle">Release Day-0</text><text x="265" y="145" fill="#64748b" font-family="sans-serif" font-size="10" text-anchor="middle">(Proactive)</text>
+                        <circle cx="430" cy="90" r="14" fill="#d97706"/><text x="430" y="95" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">3</text>
+                        <text x="430" y="55" fill="#92400e" font-family="sans-serif" font-weight="bold" font-size="12" text-anchor="middle">Real-World Friction</text><text x="430" y="70" fill="#64748b" font-family="sans-serif" font-size="10" text-anchor="middle">(Reactive)</text>
+                        <circle cx="595" cy="90" r="14" fill="#d97706"/><text x="595" y="95" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">4</text>
+                        <text x="595" y="130" fill="#92400e" font-family="sans-serif" font-weight="bold" font-size="12" text-anchor="middle">Autonomous Catch</text><text x="595" y="145" fill="#64748b" font-family="sans-serif" font-size="10" text-anchor="middle">(Reactive)</text>
+                        <circle cx="760" cy="90" r="14" fill="#0d9488"/><text x="760" y="95" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">5</text>
+                        <text x="760" y="55" fill="#065f46" font-family="sans-serif" font-weight="bold" font-size="12" text-anchor="middle">The Loop Closes</text><text x="760" y="70" fill="#64748b" font-family="sans-serif" font-size="10" text-anchor="middle">(Unified Governance)</text>
+                    </svg>
+                </div>
+
+                <h3>The Proactive Engine: Anatomy of the Docs-as-Code Pipeline</h3>
+                <div class="grid-2" style="margin-top: 20px;">
+                    <div class="step-card">
+                        <div class="step-badge blue">1</div>
+                        <h4>Authoring in the Codebase</h4>
+                        <p>Product Managers write documentation in <code>.md</code> files stored in <code>/docs</code> right next to the product code, forcing a clean, scannable structure.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge blue">2</div>
+                        <h4>Automated Quality Gate (Linting)</h4>
+                        <p>An automated CI/CD script scans the PR. It instantly fails the build if it detects broken links, missing metadata tags, or missing UI screenshots.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge blue">3</div>
+                        <h4>The Peer Review (Doc-Block)</h4>
+                        <p>Support Agents read the Markdown file to ensure it follows the 10-Step Ceiling and BLUF summary rules. If docs are missing, they block the release.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge blue">4</div>
+                        <h4>Synchronized Deployment</h4>
+                        <p>When merged, the CI/CD pipeline updates the SaaS product and simultaneously compiles the Markdown into the Help Center UI. Both go live at the exact same millisecond.</p>
+                    </div>
+                </div>
+
+                <h3>The Reactive Engine: Anatomy of the One-Click "Solve Loop"</h3>
+                <p>This workflow relies on a lightweight integration (or agentic LLM parser) bridging the support agent's UI and the Help Center CMS.</p>
+                <div class="grid-2">
+                    <div class="step-card">
+                        <div class="step-badge amber">1</div>
+                        <h4>The Novel Resolution</h4>
+                        <p>An agent figures out a workaround for a new issue and types a clear reply to the customer. The customer confirms it worked.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge amber">2</div>
+                        <h4>Agentic Macro Extraction</h4>
+                        <p>The agent clicks <strong>"Flag to Knowledge Base."</strong> It scrubs PII, extracts the symptom (Intent), and isolates the agent's exact instructions (Fix).</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge amber">3</div>
+                        <h4>Staging in the Pipeline</h4>
+                        <p>The extracted data is pushed via API into the Flagged-for-Documentation Queue on the Content Admin Console, mapped directly into the Tier 1 format.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge amber">4</div>
+                        <h4>60-Second Governance Review</h4>
+                        <p>A Content Admin opens the pre-populated draft, formats UI buttons to bold, attaches Metadata Tags, and hits Publish. Two weeks of manual backlog review becomes minutes.</p>
+                    </div>
+                </div>
+
+                <h4>CRM to CMS Data Mapping Table</h4>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">CRM Source Data</th>
+                            <th style="width: 35%;">Content Admin CMS Field</th>
+                            <th style="width: 40%;">End-User UI Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Customer's complaint</strong></td>
+                            <td><strong>Article H1 Title &amp; Search Synonyms</strong></td>
+                            <td>Mirrors natural customer vocabulary for instant search hits.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agent's initial diagnostic</strong></td>
+                            <td><strong>The BLUF Summary Block</strong></td>
+                            <td>The 1–2 sentence Tier 1 Quick Fix at the top of the page.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agent's numbered instructions</strong></td>
+                            <td><strong>Tier 2 Walkthrough (&lt;ol&gt;)</strong></td>
+                            <td>The scannable 10-step execution flow.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ticket Tags</strong> (e.g., Billing)</td>
+                            <td><strong>Metadata Badges / Routing</strong></td>
+                            <td>Routes the article to the correct Category Landing Page.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- SECTION 6 -->
+            <section id="s6">
+                <h2>6. Content Governance &amp; Implementation Scorecard</h2>
+                <p>To maintain operational integrity and prevent content drift over time, all documentation authors (Support Agents &amp; Onboarding Specialists) must adhere to our standardized quality checklist before publishing or updating any article within the <strong>Content Admin Console</strong>.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Evaluation Criterion</th>
+                            <th>Mandatory Governance Requirement</th>
+                            <th>Enforcement Mechanism</th>
+                            <th>Target Compliance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1. Action-First Title</strong></td>
+                            <td>Heading must start with an active verb or clear symptom (<em>"How to Set Up..."</em>, <em>"Fixing..."</em>). No noun-only titles.</td>
+                            <td>Editorial Peer Review</td>
+                            <td><span class="badge pass">100% Mandatory</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. BLUF Summary Block</strong></td>
+                            <td>First 1–3 sentences must directly state the solution or outcome before any background context.</td>
+                            <td>CMS Template Lock</td>
+                            <td><span class="badge pass">100% Mandatory</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. Step-Cap Ceiling</strong></td>
+                            <td>Core procedural instructions must not exceed 10 numbered steps. Complex flows must be chunked.</td>
+                            <td>Automated Quality Scanner</td>
+                            <td><span class="badge strict">Strict Ceiling</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>4. UI Label Bolding</strong></td>
+                            <td>Every clickable UI button, tab, or menu label must be explicitly bolded in procedural text.</td>
+                            <td>Editorial Style Guide</td>
+                            <td><span class="badge pass">100% of Steps</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>5. Role-Adjacency Block</strong></td>
+                            <td>Articles involving RBAC permissions must include an Admin troubleshooting accordion at the bottom.</td>
+                            <td>Editorial Peer Review</td>
+                            <td><span class="badge warn">Where Applicable</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>6. Zero Promo Noise</strong></td>
+                            <td>Absolute ban on upsell banners, marketing cross-sells, or pricing promotions (Rule XC-03).</td>
+                            <td>Automated Compliance Check</td>
+                            <td><span class="badge pass">100% Zero-Tolerance</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>7. Assigned Owner &amp; Review</strong></td>
+                            <td>Every article must have an assigned internal agent owner and a defined freshness review interval.</td>
+                            <td>CMS Publish Blocker</td>
+                            <td><span class="badge pass">100% Mandatory</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p><strong>Open the Shop • Service Delivery Platform Help Center Content Strategy Report</strong></p>
+        <p>Prepared for UI/UX Design, Product Engineering &amp; Content Operations • Document Control Version: Comprehensive Release</p>
+    </footer>
+
+    <script>
+        // Matrix Filter Logic
+        function filterMatrix(format, buttonElement) {
+            var buttons = document.querySelectorAll('.filter-btn');
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove('active');
+            }
+            buttonElement.classList.add('active');
+
+            var rows = document.querySelectorAll('.matrix-row');
+            for (var j = 0; j < rows.length; j++) {
+                var rowFormat = rows[j].getAttribute('data-format');
+                if (format === 'all' || rowFormat === format) {
+                    rows[j].style.display = '';
+                } else {
+                    rows[j].style.display = 'none';
+                }
+            }
+        }
+
+        // Scrollspy Sidebar Logic
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".sidebar nav ul li a");
+
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 100) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach((link) => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === "#" + current) {
+                    link.classList.add("active");
+                }
+            });
+        });
+    </script>
+</body>
+</html>

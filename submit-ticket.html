@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit a Ticket — Help Center</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="solv">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="index.html" class="header-logo" aria-label="Return to Help Center home"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Help Center..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Notifications">🔔<span class="badge-dot"></span></button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container" style="max-width:560px; padding-bottom:64px; padding-top:64px;">
+      <nav class="breadcrumb"><a href="index.html">Help Center</a><span class="sep">/</span><span class="current">Submit a Ticket</span></nav>
+
+      <!-- Entry-point only: hands off to the separate Ticketing module. No form fields render here. -->
+      <div class="card card-pad" style="text-align:center; padding:48px 32px;">
+        <div style="font-size:40px; margin-bottom:12px;">🎫</div>
+        <h1 class="heading-l" style="margin-bottom:8px;">Get help from our support team</h1>
+        <p class="body-m text-secondary" style="margin-bottom:28px; max-width:420px; margin-left:auto; margin-right:auto;">
+          This takes you to our ticketing tool, where you can describe your issue, attach screenshots, and track its status. Any search context you had is carried forward automatically.
+        </p>
+        <button class="btn btn-primary btn-l" data-ticket-handoff aria-label="Continue to the support ticket form — leaves the Help Center">Continue to Ticket Form →</button>
+        <p class="caption-m" style="margin-top:16px; color:var(--text-muted);" data-handoff-status></p>
+      </div>
+
+      <p class="body-s text-secondary" style="text-align:center; margin-top:20px;">
+        Looking for something else? <a href="index.html">Return to the Help Center</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links"><a href="index.html">Help Center Home</a><a href="account-preferences.html">Account &amp; Preferences</a></div>
+      <p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p>
+    </div>
+  </footer>
+</div>
+<script src="app.js"></script>
+<script>
+  // Demo hand-off: in production this navigates to the external Ticketing module,
+  // passing forward any failed search query / referring context as a parameter.
+  document.querySelector('[data-ticket-handoff]')?.addEventListener('click', function(btn){
+    const status = document.querySelector('[data-handoff-status]');
+    this.disabled = true;
+    this.textContent = 'Redirecting…';
+    status.textContent = '';
+    setTimeout(()=>{
+      // Simulated: ticketing module unreachable fallback (per FRD error-handling spec)
+      status.textContent = 'Demo prototype — the external Ticketing module is not wired up here.';
+      this.disabled = false;
+      this.textContent = 'Continue to Ticket Form →';
+    }, 700);
+  });
+</script>
+</body>
+</html>

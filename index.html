@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Help Center — Solv</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="solv">
+
+  <!-- Global Header -->
+  <header class="global-header">
+    <div class="container">
+      <a href="index.html" class="header-logo" aria-label="Return to Help Center home">
+        <span class="logo-dot">S</span><span>Solv Help Center</span>
+      </a>
+
+      <div class="header-search">
+        <input type="search" placeholder="Search Help Center..." data-hc-search aria-label="Search Help Center" role="combobox" aria-autocomplete="list">
+        <span class="search-icon">🔍︎</span>
+        <div class="header-suggest" data-suggest-box>
+          <div class="header-suggest-item"><span class="type-icon">A</span>How to create a Knowledge Base in Insights Studio</div>
+          <div class="header-suggest-item"><span class="type-icon">A</span>Setting up a Converse bot flow</div>
+          <div class="header-suggest-item"><span class="type-icon">F</span>Trust Gateway rate limit FAQ</div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger aria-haspopup="menu" aria-label="Account menu">
+            <div class="avatar">RS</div>
+          </button>
+          <div class="account-dropdown" data-account-dropdown role="menu">
+            <a href="account-preferences.html">Account &amp; Preferences</a>
+            <a href="#">Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+
+    <!-- Hero Search Zone -->
+    <section style="padding:64px 0 40px; text-align:center;">
+      <div class="container" style="max-width:720px;">
+        <div style="width:48px;height:48px;border-radius:12px;background:var(--solv-500);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;margin:0 auto 20px;">S</div>
+        <h1 class="display-m" style="margin-bottom:28px;">How can we help you?</h1>
+        <div style="position:relative; max-width:600px; margin:0 auto;">
+          <input type="search" class="form-input" style="height:56px; border-radius:999px; padding-left:22px; font-size:15px; box-shadow:var(--shadow-s);" placeholder="Describe what you need help with..." data-hc-search>
+          <span style="position:absolute; right:20px; top:50%; transform:translateY(-50%); color:var(--text-muted);"></span>
+          <div class="header-suggest" data-suggest-box style="text-align:left;">
+            <div class="header-suggest-item"><span class="type-icon">A</span>How to create a Knowledge Base in Insights Studio</div>
+            <div class="header-suggest-item"><span class="type-icon">A</span>Setting up a Converse bot flow</div>
+            <div class="header-suggest-item"><span class="type-icon">F</span>Trust Gateway rate limit FAQ</div>
+          </div>
+        </div>
+        <p class="caption-m" style="margin-top:14px;">Press <strong>Cmd/Ctrl+K</strong> to search from anywhere</p>
+      </div>
+    </section>
+
+    <!-- Product/Topic Picker Grid -->
+    <section class="container" style="padding-bottom:24px;">
+      <p class="label-m" style="text-align:center; color:var(--text-muted); margin-bottom:20px;">BROWSE BY PRODUCT</p>
+      <div class="picker-grid">
+        <a class="picker-card" href="reqease/index.html" data-product="reqease">
+          <div class="picker-icon" style="background:var(--brand-0); color:var(--brand-600);">🧩</div>
+          <div class="pt-name">Insights Studio</div>
+          <div class="pt-desc">Knowledge base authoring, change requests &amp; approvals</div>
+        </a>
+        <a class="picker-card" href="voice-studio/index.html" data-product="voice">
+          <div class="picker-icon" style="background:#E8F6F9; color:#166270;">🎙️</div>
+          <div class="pt-name">Converse</div>
+          <div class="pt-desc">Build and manage voice bot experiences</div>
+        </a>
+        <a class="picker-card" href="content-creation/index.html" data-product="content">
+          <div class="picker-icon" style="background:#FBF1ED; color:#A02F0C;">🎨</div>
+          <div class="pt-name">Content Studio</div>
+          <div class="pt-desc">Generate and manage marketing content</div>
+        </a>
+        <a class="picker-card" href="api-gateway/index.html" data-product="apigateway">
+          <div class="picker-icon" style="background:#EEF4FB; color:#1655A1;">🔌</div>
+          <div class="pt-name">Trust Gateway</div>
+          <div class="pt-desc">Manage APIs, routing &amp; access policies</div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">Help Center Home</a>
+        
+        <a href="submit-ticket.html">Submit a Ticket</a>
+        <a href="account-preferences.html">Account &amp; Preferences</a>
+      </div>
+      <p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p>
+    </div>
+  </footer>
+</div>
+
+<!-- Cmd+K Instant Search Modal -->
+<div class="overlay" data-cmdk-modal>
+  <div class="modal" style="max-width:600px;">
+    <div class="modal-titlebar">
+      <input type="search" placeholder="Search anything..." style="border:none; font-size:16px; width:100%; outline:none;" autofocus>
+      <button data-close aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="caption-m" style="margin-bottom:10px;">SUGGESTIONS</p>
+      <div class="header-suggest-item"><span class="type-icon">A</span>How to create a Knowledge Base in Insights Studio</div>
+      <div class="header-suggest-item"><span class="type-icon">A</span>Setting up a Converse bot flow</div>
+      <div class="header-suggest-item"><span class="type-icon">F</span>Trust Gateway rate limit FAQ</div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

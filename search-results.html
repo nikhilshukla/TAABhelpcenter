@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Results — Help Center</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="solv">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="index.html" class="header-logo" aria-label="Return to Help Center home"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search">
+        <input type="search" placeholder="Search Help Center..." data-hc-search value="how to create a knowledge base" role="combobox" aria-autocomplete="list" aria-label="Edit search query">
+        <span class="search-icon">🔍</span>
+        <div class="header-suggest" data-suggest-box></div>
+      </div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Notifications">🔔<span class="badge-dot"></span></button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger aria-haspopup="menu"><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Help Center</a><span class="sep">/</span><span class="current">Search Results</span></nav>
+
+      <div style="display:flex; gap:32px; align-items:flex-start; padding-bottom:64px;">
+        <!-- Filter rail -->
+        <aside class="filter-rail">
+          <h4>Content Type</h4>
+          <div class="chip-row" data-chip-group="multi" style="flex-direction:column; align-items:flex-start; gap:8px;">
+            <button class="chip active" style="width:100%; text-align:left;">All</button>
+            <button class="chip" style="width:100%; text-align:left;">Documentation</button>
+          </div>
+          <h4 style="margin-top:24px;">Product</h4>
+          <div class="chip-row" data-chip-group="multi" style="flex-direction:column; align-items:flex-start; gap:8px;">
+            <button class="chip">Insights Studio</button>
+            <button class="chip">Converse</button>
+            <button class="chip">Content Studio</button>
+            <button class="chip">Trust Gateway</button>
+          </div>
+        </aside>
+
+        <!-- Main results -->
+        <div class="col-main">
+          <div class="chip-row" data-chip-group="multi" style="margin-bottom:20px;">
+            <button class="chip active" aria-pressed="true">All</button>
+            <button class="chip" aria-pressed="false">Documentation</button>
+          </div>
+
+          <!-- Synthesized Answer -->
+          <div class="synth-answer-card">
+            <div class="sa-label">✨ Synthesized Answer</div>
+            <p>To create a Knowledge Base in Insights Studio, log in with a valid AD ID, click <strong>Create Requirement</strong>, then select the Application, Category, and Module. If the category or module doesn't exist yet, choose the "doesn't exist" option to create it directly on the Canvas. Selecting a component and clicking Proceed loads the existing KB into the Canvas for editing, or opens a blank canvas if none exists.</p>
+            <a class="sa-source" href="reqease/article.html">Source: How to Create a Knowledge Base — Insights Studio Guide</a>
+          </div>
+
+          <div class="result-group-label">Documentation &amp; Help Articles</div>
+          <a class="result-card" href="reqease/article.html" aria-label="How to Create a Knowledge Base">
+            <div class="rc-title">📄 How to Create a Knowledge Base <span class="badge badge-brand" data-product="reqease" style="background:var(--brand-0); color:var(--brand-700);">Insights Studio</span></div>
+            <div class="rc-snippet">User logs in to Insights Studio with valid AD ID and lands on Home Page, then clicks 'Create Requirement' CTA which opens a modal for Application-Category-Module selection...</div>
+          </a>
+          <a class="result-card" href="reqease/article.html" aria-label="How to Edit an Existing Knowledge Base">
+            <div class="rc-title">📄 How to Edit an Existing Knowledge Base <span class="badge badge-brand" style="background:var(--brand-0); color:var(--brand-700);">Insights Studio</span></div>
+            <div class="rc-snippet">Search for keywords or a question — if you have access to the application, an 'Edit' option appears at the bottom of the result, taking you to Canvas...</div>
+          </a>
+          <a class="result-card" href="reqease/article.html" aria-label="How to Create a Change Request">
+            <div class="rc-title">📄 How to Create a Change Request <span class="badge badge-brand" style="background:var(--brand-0); color:var(--brand-700);">Insights Studio</span></div>
+            <div class="rc-snippet">Selecting a component and clicking Proceed loads the existing KB in canvas, where a user story is created — the knowledge base updates once the story goes Live...</div>
+          </a>
+
+          <div class="pagination">
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links"><a href="index.html">Help Center Home</a><a href="submit-ticket.html">Submit a Ticket</a><a href="account-preferences.html">Account &amp; Preferences</a></div>
+      <p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p>
+    </div>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

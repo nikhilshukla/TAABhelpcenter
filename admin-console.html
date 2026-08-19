@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Admin Console — Internal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="solv">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="admin-console.html" class="header-logo"><span class="logo-dot">S</span><span>Content Admin Console</span></a>
+      <div class="header-right" style="margin-left:auto;">
+        <span class="badge badge-warning">Internal Only</span>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar" style="background:var(--n-800);">CO</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="index.html">Exit to Public Help Center</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container" style="padding-bottom:64px;">
+      <h1 class="heading-xl" style="margin:24px 0 24px;">Content Health Dashboard</h1>
+
+      <!-- Health Overview -->
+      <div class="stat-grid" style="margin-bottom:32px;">
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--yellow-600);">23</div>
+          <div class="stat-label">Articles Overdue for Review</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--red-600);">7</div>
+          <div class="stat-label">Ownership Gaps</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--blue-600, #3271D7);">14</div>
+          <div class="stat-label">Coverage Gaps</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">312</div>
+          <div class="stat-label">Zero-Result Queries (30d)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--red-600);">2</div>
+          <div class="stat-label">CSAT Deflection Loop — Pending Rewrite</div>
+        </div>
+      </div>
+
+      <!-- Actionable Queues -->
+      <div class="tabs-row" data-tabs style="margin-bottom:24px;">
+        <button class="tab-item active" data-tab-target="flagged">Flagged for Documentation</button>
+        <button class="tab-item" data-tab-target="csat">CSAT Deflection Loop</button>
+        <button class="tab-item" data-tab-target="requests">Reader Content Requests</button>
+        <button class="tab-item" data-tab-target="patterns">Recurring Issue Patterns</button>
+        <button class="tab-item" data-tab-target="pipeline">Draft/Review/Publish Pipeline</button>
+      </div>
+
+      <div data-tab-panel="flagged">
+        <p class="caption-m" style="margin-bottom:12px; color:var(--text-muted);">🔒 Ticket transcripts are PII-scrubbed automatically before entering this queue. Each item lands as a pre-filled Tier 1 (BLUF) / Tier 2 (steps) draft, ready for a 60-second governance review.</p>
+        <table class="admin-table">
+          <thead><tr><th>Ticket</th><th>Topic</th><th>Product</th><th>Flagged By</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>TCK-40213</td><td>Module doesn't exist — naming convention unclear</td><td>Insights Studio</td><td>A. Mehta</td><td><button class="btn btn-ghost btn-s">Open Draft →</button></td></tr>
+            <tr><td>TCK-40198</td><td>Voice bot fails on multi-language fallback</td><td>Converse</td><td>S. Rao</td><td><button class="btn btn-ghost btn-s">Open Draft →</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div data-tab-panel="csat" style="display:none;">
+        <p class="caption-m" style="margin-bottom:12px; color:var(--text-muted);">Articles that received a 👎 "No" on the Helpfulness Widget, routed here automatically with the reader's comment and query context for rewrite.</p>
+        <table class="admin-table">
+          <thead><tr><th>Article</th><th>Product</th><th>Reader Comment</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>Configuring Rate Limit Policies</td><td>Trust Gateway</td><td>"Didn't explain what happens to in-flight requests during the 1–2 min propagation window."</td><td><button class="btn btn-ghost btn-s">Rewrite →</button></td></tr>
+            <tr><td>Setting Up Your First Voice Bot</td><td>Converse</td><td>"Publish button was greyed out, no explanation why."</td><td><button class="btn btn-ghost btn-s">Rewrite →</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div data-tab-panel="requests" style="display:none;">
+        <table class="admin-table">
+          <thead><tr><th>Suggested Topic</th><th>Product</th><th>Submitted By</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>How to bulk-import KB entries</td><td>Insights Studio</td><td>Reader submission</td><td><button class="btn btn-ghost btn-s">Review →</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div data-tab-panel="patterns" style="display:none;">
+        <table class="admin-table">
+          <thead><tr><th>Query Pattern</th><th>Occurrences</th><th>Priority</th></tr></thead>
+          <tbody>
+            <tr><td>"api gateway 429 error"</td><td>58</td><td><span class="badge badge-error">High</span></td></tr>
+            <tr><td>"content export failing"</td><td>21</td><td><span class="badge badge-warning">Medium</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div data-tab-panel="pipeline" style="display:none;">
+        <div class="kanban-board">
+          <div class="kanban-col"><h4>Draft <span>3</span></h4>
+            <div class="kanban-card"><div class="kc-title">How to Bulk-Import KB Entries</div><div class="caption-m">Insights Studio · Unassigned</div></div>
+            <div class="kanban-card"><div class="kc-title">Voice Bot Multi-Language Fallback</div><div class="caption-m">Converse · S. Rao</div></div>
+          </div>
+          <div class="kanban-col"><h4>In Review <span>2</span></h4>
+            <div class="kanban-card"><div class="kc-title">Configuring Rate Limit Policies v2</div><div class="caption-m">Trust Gateway · R. Sharma</div></div>
+          </div>
+          <div class="kanban-col"><h4>Approved <span>1</span></h4>
+            <div class="kanban-card"><div class="kc-title">Setting Up Brand Voice Guidelines</div><div class="caption-m">Content Studio · P. Nair</div></div>
+          </div>
+          <div class="kanban-col"><h4>Published <span>4</span></h4>
+            <div class="kanban-card"><div class="kc-title">How to Create a Knowledge Base</div><div class="caption-m">Insights Studio · R. Sharma</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Authoring Workspace -->
+      <h2 class="heading-l" style="margin:48px 0 20px;">Article Authoring Workspace</h2>
+      <div class="card card-pad">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px;">
+          <div>
+            <h3 class="heading-s">How to Create a Knowledge Base</h3>
+            <p class="caption-m">Insights Studio / Getting Started</p>
+          </div>
+          <span class="badge badge-success">Pass — automated checks</span>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label">Ownership Assignment</label>
+            <select class="form-select"><option>Rohan Sharma</option><option>Priya Nair</option></select>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label">Review Schedule (internal only)</label>
+            <input type="date" class="form-input" value="2026-10-01">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Body (Overview + Use Cases template locked)</label>
+          <textarea class="form-textarea" style="min-height:160px;">## Overview
+Insights Studio 2.0 lets Creators build and maintain Knowledge Base (KB) entries...
+
+## Use Cases
+Use this flow when your application, category, or module already exists...</textarea>
+        </div>
+
+        <div class="card" style="background:var(--n-50); padding:14px 16px; margin-bottom:20px;">
+          <p class="label-m" style="font-weight:600; margin-bottom:6px;">Automated Structure/Quality Check</p>
+          <p class="body-s text-secondary">✓ Overview section present · ✓ Use Cases section present · ✓ No broken links · ✓ No orphaned content</p>
+        </div>
+
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-secondary btn-m">Save Draft</button>
+          <button class="btn btn-primary btn-m">Publish</button>
+          <button class="btn btn-ghost btn-m" data-open-modal="#versionHistoryModal">View Version History</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-bottom">Internal Content Admin Console — never shown to public or customer-facing users.</p></div></footer>
+</div>
+
+<div class="overlay" id="versionHistoryModal">
+  <div class="modal">
+    <div class="modal-titlebar"><h3>Version History</h3><button data-close-modal aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <div class="card card-pad" style="margin-bottom:10px;"><div class="body-s" style="font-weight:600;">v3 — Current</div><div class="caption-m">Edited by R. Sharma · 2 days ago</div></div>
+      <div class="card card-pad" style="margin-bottom:10px;"><div class="body-s" style="font-weight:600;">v2</div><div class="caption-m">Edited by P. Nair · 3 weeks ago</div><button class="btn btn-ghost btn-s" style="margin-top:8px;">Restore this version</button></div>
+      <div class="card card-pad"><div class="body-s" style="font-weight:600;">v1</div><div class="caption-m">Created by R. Sharma · 2 months ago</div><button class="btn btn-ghost btn-s" style="margin-top:8px;">Restore this version</button></div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-tertiary btn-m" data-close-modal>Close</button></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
