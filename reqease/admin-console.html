@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Console — Insights Studio — Help Center</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="reqease">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="../index.html" class="header-logo" aria-label="Return to Help Center home"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Insights Studio help..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="../account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <div class="three-col">
+        <!-- Left: Global Sidebar -->
+        <aside class="sidebar-nav">
+          <a href="../index.html" class="back-link">← Back to Homepage</a>
+          <nav aria-label="Help Center navigation">
+            <div class="tree-group">
+              <div class="tree-parent active">Insights Studio</div>
+              <div class="tree-children">
+                <a href="index.html">Overview</a>
+                <a href="what-is.html">What is a Knowledge Base Entry?</a>
+                <a href="article.html">How to Create a Knowledge Base</a>
+                <a href="admin-console.html" class="active">Admin Console</a>
+              </div>
+            </div>
+            <div class="tree-group"><a href="../voice-studio/index.html" class="tree-parent" style="display:block;">Converse</a></div>
+            <div class="tree-group"><a href="../content-creation/index.html" class="tree-parent" style="display:block;">Content Studio</a></div>
+            <div class="tree-group"><a href="../api-gateway/index.html" class="tree-parent" style="display:block;">Trust Gateway</a></div>
+          </nav>
+        </aside>
+
+        <!-- Center: Article -->
+        <div class="col-main" style="max-width:700px;">
+          <nav class="breadcrumb"><a href="../index.html">Help Center</a><span class="sep">/</span><a href="index.html">Insights Studio</a><span class="sep">/</span><span class="current">Admin Console</span></nav>
+
+          <div class="article-masthead">
+            <div class="efficacy-banner"><span aria-hidden="true">✓</span> This article helped 97% of users solve their issue</div>
+            <h1 class="heading-xl">Admin Console: Configuring &amp; Governing Your Insights Studio Tenant</h1>
+          </div>
+
+          <div class="article-body">
+            <div class="quick-fix-block" id="quick-fix">
+              <div class="qf-label"><span aria-hidden="true">⚡</span> Quick Fix</div>
+              <p>Admin Console is where a <strong>Customer IT Super Admin</strong> configures the whole tenant — organisation profile, integrations, users &amp; access, approval workflows, templates, and billing — across six modules. Most modules are Super-Admin-only; <strong>Application Owners</strong> get scoped access to their own application only.</p>
+            </div>
+
+            <h2 id="overview">Overview</h2>
+            <p>Admin Console is the platform configuration and governance hub, used primarily by the Customer IT Super Admin to set up and run the organisation's account on Insights Studio. Application Owners have scoped access limited to their own application's settings. All configuration lives on one centralised, governed surface rather than scattered settings pages.</p>
+
+            <h2 id="use-cases">Use Cases</h2>
+            <p>Use Admin Console when setting up a new tenant, connecting external tools like Confluence or Jira, inviting and managing users, defining approval workflows for an application, customising document templates, or checking subscription and token usage.</p>
+
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>This help section covers only the six modules mapped to Admin Console: Organisation Profile, Integration Hub, User and Access Management, Approval Workflow Setup, Template Configuration, and Billing &amp; Usage.</span>
+            </div>
+
+            <div class="tier-label">Tier 2 — Walkthrough: The Six Modules (~60 seconds each)</div>
+            <h2 id="modules">Modules in Admin Console</h2>
+
+            <h3 style="margin-top:24px;">1. Organisation Profile</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin only.</p>
+            <p>A fully <strong>read-only</strong> provisioning record for the tenant — not an editable settings form. It shows:</p>
+            <ol>
+              <li><strong>Registration Details</strong> — organisation name, SKU/tier, deployment model, tenant ID, data residency region, registered date, and status.</li>
+              <li><strong>Provisioning Journey</strong> — a step-by-step timeline (organisation registered → plan and environment configured → configuration confirmed → workspace provisioned).</li>
+              <li><strong>Welcome Email Status</strong> — recipient and delivery confirmation.</li>
+            </ol>
+            <div class="callout callout-warning">
+              <span class="callout-icon">⚠️</span>
+              <span>None of these details can be edited directly in-app. If something needs to change (e.g. organisation name or data residency region), contact your Customer Success Manager rather than looking for a self-edit option here.</span>
+            </div>
+
+            <h3 style="margin-top:32px;">2. Integration Hub</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin only — no access for Application Owner or any other role.</p>
+            <p>Connect and manage the integrations that feed and sync with Insights Studio:</p>
+            <ol>
+              <li><strong>KB connectors</strong> — Confluence, SharePoint, GitHub Wiki, and similar sources for knowledge base ingestion.</li>
+              <li><strong>Ingestion log</strong> — a record of sync events: timestamp, source, action, number of articles synced, and success/failure status.</li>
+              <li><strong>ALM sync connections</strong> — Azure DevOps and Jira, configured for two-way work item sync.</li>
+            </ol>
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>Each connector's configuration modal covers connection setup only (an identifier field plus an authentication method). KB/ACM mapping and scope selection happen elsewhere, e.g. in the KB ingestion flow.</span>
+            </div>
+
+            <h3 style="margin-top:32px;">3. User and Access Management</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin (full, tenant-wide, including Custom Roles) · Application Owner (own application's users only, cannot create Custom Roles).</p>
+            <div class="mockup-screenshot">
+              <div class="mockup-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">insightsstudio.solv.app/admin/access</span></div>
+              <div class="mockup-body">
+                <div class="mockup-label">Access Grants</div>
+                <div class="mockup-row"><div class="mockup-field">R. Sharma — Creator — Insights Studio / CASCADE</div></div>
+                <div class="mockup-row"><div class="mockup-field">P. Nair — Approver — Converse / NODE-ONLY</div></div>
+                <div class="mockup-row" style="justify-content:flex-end;"><div class="mockup-btn highlight">+ Invite User</div></div>
+              </div>
+              <div class="mockup-caption">User and Access Management — grants show user, role, scope, and inheritance behaviour</div>
+            </div>
+            <ol>
+              <li>View total users, active grants, and expiring-soon alerts at a glance.</li>
+              <li>Each grant records the user, role, application/KB scope, and inheritance behaviour (<strong>CASCADE</strong>, <strong>NODE-ONLY</strong>, <strong>BLOCK</strong>, or <strong>ISOLATE</strong>).</li>
+              <li>Invite new users, assign or update role–application combinations, and immediately revoke access.</li>
+              <li>Export the access grant list.</li>
+              <li><strong>Super Admin only:</strong> create Custom Roles composed from granular permission sets, for access needs the 5 fixed roles don't cleanly cover.</li>
+            </ol>
+
+            <h3 style="margin-top:32px;">4. Approval Workflow Setup</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin (full, all applications) · Application Owner (own application only). No access for Creator, Requestor, or Approver.</p>
+            <ol>
+              <li>Filter workflows by tier — <strong>W0</strong> auto-approve through <strong>W4</strong> four-level governance — and by status (Live, Draft, Archived).</li>
+              <li>Each workflow shows its participant approver chain, version, and any Change Requests currently running through it.</li>
+              <li>Create new workflows, start from pre-built templates, or edit, duplicate, and archive existing ones.</li>
+            </ol>
+            <div class="callout callout-warning">
+              <span class="callout-icon">⚠️</span>
+              <span>Configuring a workflow here does not itself grant approval rights. The Customer IT Super Admin holds workflow <em>configuration</em> authority only, and gains standing approve/reject rights solely by being explicitly named as a participant in a specific workflow, same as any other approver.</span>
+            </div>
+
+            <h3 style="margin-top:32px;">5. Template Configuration</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin (full, all applications) · Application Owner (own application only). No access for Creator, Requestor, or Approver.</p>
+            <p>Manage document templates across artifact types — BRD, UD, SOP, and Policy, extensible as new types are introduced:</p>
+            <ol>
+              <li><strong>Sample Templates</strong> — pre-built, global or industry-specific (e.g. BFSI, Insurance).</li>
+              <li><strong>Custom Templates</strong> — authored by your tenant.</li>
+            </ol>
+            <p>Each template defines its sections, which fields are mandatory, and tracks version, usage count, and last-updated details.</p>
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>Editing a template does not retroactively change documents already in progress — existing in-flight documents continue on their original template version until they're submitted.</span>
+            </div>
+
+            <h3 style="margin-top:32px;">6. Billing &amp; Usage</h3>
+            <p><strong>Who can access it:</strong> Customer IT Super Admin only.</p>
+            <ol>
+              <li>View the current plan and subscription details.</li>
+              <li>Monitor usage against plan limits — AI tokens, active users, KB storage, and projects.</li>
+              <li>Manage how the tenant's token pool is allocated across users.</li>
+              <li>View and pay invoices.</li>
+              <li>Upgrade, downgrade, renew, or cancel the subscription — provisioning/deprovisioning happens automatically when the plan changes.</li>
+            </ol>
+            <div class="callout callout-warning">
+              <span class="callout-icon">⚠️</span>
+              <span>This is the only place to manage or change your subscription. A read-only billing summary also appears in Reports &amp; Analytics → Executive Summary, but that view is for reference only.</span>
+            </div>
+
+            <div class="embedded-faq" style="margin:28px 0;">
+              <div class="faq-item">
+                <button class="faq-q">Who can access Admin Console at all? <span class="chev">▾</span></button>
+                <div class="faq-a">Customer IT Super Admin has full tenant-wide access to all six modules. Application Owner has scoped access to a subset of modules for their own application(s) only. Creator, Requestor, and Approver do not have access to Admin Console.</div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q">Can an Application Owner create a Custom Role? <span class="chev">▾</span></button>
+                <div class="faq-a">No. Only the Customer IT Super Admin can create, edit, or revoke a Custom Role — this cannot be delegated to an Application Owner, even within their own application.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="role-adjacency-accordion open" data-accordion>
+            <button class="ra-header" aria-expanded="true">Admin Troubleshooting: Module Access by Role <span class="chev" aria-hidden="true">▾</span></button>
+            <div class="ra-panel">
+              <div class="ra-panel-inner">
+                <p>If a module is missing or greyed out, check the required role below. Access to Insights Studio modules is granted per the CASCADE / NODE-ONLY / BLOCK / ISOLATE inheritance model configured in User and Access Management.</p>
+                <table class="diagnostic-table">
+                  <thead><tr><th>Module</th><th>Super Admin</th><th>Application Owner</th></tr></thead>
+                  <tbody>
+                    <tr><td>Organisation Profile</td><td><strong>Full (read-only)</strong></td><td>No access</td></tr>
+                    <tr><td>Integration Hub</td><td><strong>Full</strong></td><td>No access</td></tr>
+                    <tr><td>User and Access Management</td><td><strong>Full + Custom Roles</strong></td><td>Own application's users only</td></tr>
+                    <tr><td>Approval Workflow Setup</td><td><strong>Full, all applications</strong></td><td>Own application only</td></tr>
+                    <tr><td>Template Configuration</td><td><strong>Full, all applications</strong></td><td>Own application only</td></tr>
+                    <tr><td>Billing &amp; Usage</td><td><strong>Full</strong></td><td>No access</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback-widget" data-feedback-widget>
+            <div class="fw-question">Was this article helpful?</div>
+            <div class="fw-buttons">
+              <button class="fw-btn" data-fb-yes aria-label="Yes, helpful">👍</button>
+              <button class="fw-btn" data-fb-no aria-label="No, not helpful">👎</button>
+              <button class="btn btn-primary btn-s" data-fb-submit style="display:none; margin-left:8px;">Submit</button>
+            </div>
+            <div class="fw-comment">
+              <textarea placeholder="Tell us more (optional)"></textarea>
+              <p class="csat-note">A "No" is routed automatically to the Content Admin Console's review queue for rewrite.</p>
+            </div>
+            <div class="fw-thankyou">✓ Thanks for your feedback!</div>
+          </div>
+
+          <h3 class="heading-s" style="margin-bottom:14px;">Related Articles</h3>
+          <div class="related-row">
+            <a class="related-card" href="article.html"><div class="rc-tag">Insights Studio</div><div class="rc-title">How to Create a Knowledge Base</div></a>
+            <a class="related-card" href="index.html"><div class="rc-tag">Insights Studio</div><div class="rc-title">How to Raise an Access Request for Insights Studio</div></a>
+          </div>
+
+          <div class="still-need-help">
+            <div>
+              <h4>Still need help?</h4>
+              <p>Get a response from our support team.</p>
+            </div>
+            <a href="../submit-ticket.html" class="btn btn-primary btn-m">Submit a Ticket</a>
+          </div>
+        </div>
+
+        <!-- Right: TOC -->
+        <aside class="toc-nav">
+          <div class="toc-title">On This Page</div>
+          <nav>
+            <a href="#quick-fix">Quick Fix</a>
+            <a href="#overview">Overview</a>
+            <a href="#use-cases">Use Cases</a>
+            <a href="#modules">Modules in Admin Console</a>
+            <a href="#feedback">Was this helpful?</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="../index.html">Help Center Home</a><a href="../submit-ticket.html">Submit a Ticket</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+
+<div class="drawer-overlay" data-drawer-overlay></div>
+<div class="mobile-drawer" data-mobile-drawer>
+  <button data-close-drawer style="margin-bottom:16px;">✕ Close</button>
+  <a href="../index.html" class="back-link">← Back to Homepage</a>
+  <div class="tree-group"><div class="tree-parent active">Insights Studio</div></div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>

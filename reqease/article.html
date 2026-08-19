@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Create a Knowledge Base — Insights Studio — Help Center</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="reqease">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="../index.html" class="header-logo"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Insights Studio help..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="../account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <div class="three-col">
+        <!-- Left: Global Sidebar -->
+        <aside class="sidebar-nav">
+          <a href="../index.html" class="back-link">← Back to Homepage</a>
+          <nav aria-label="Help Center navigation">
+            <div class="tree-group">
+              <div class="tree-parent active">Insights Studio</div>
+              <div class="tree-children">
+                <a href="index.html">Overview</a>
+                <a href="what-is.html">What is a Knowledge Base Entry?</a>
+                <a href="article.html" class="active">How to Create a Knowledge Base</a>
+                <a href="admin-console.html">Admin Console</a>
+              </div>
+            </div>
+            <div class="tree-group"><a href="../voice-studio/index.html" class="tree-parent" style="display:block;">Converse</a></div>
+            <div class="tree-group"><a href="../content-creation/index.html" class="tree-parent" style="display:block;">Content Studio</a></div>
+            <div class="tree-group"><a href="../api-gateway/index.html" class="tree-parent" style="display:block;">Trust Gateway</a></div>
+          </nav>
+        </aside>
+
+        <!-- Center: Article -->
+        <div class="col-main" style="max-width:700px;">
+          <nav class="breadcrumb"><a href="../index.html">Help Center</a><span class="sep">/</span><a href="index.html">Insights Studio</a><span class="sep">/</span><span class="current">How to Create a Knowledge Base</span></nav>
+
+          <div class="article-masthead">
+            <div class="efficacy-banner"><span aria-hidden="true">✓</span> This article helped 95% of users solve their issue</div>
+            <h1 class="heading-xl">How to Create a Knowledge Base</h1>
+          </div>
+
+          <div class="article-body">
+            <div class="quick-fix-block" id="quick-fix">
+              <div class="qf-header">
+                <div class="qf-label"><span aria-hidden="true">⚡</span> Quick Fix</div>
+                <div class="qf-feedback" data-feedback-widget>
+                  <span class="fw-question">Did this solve your issue?</span>
+                  <div class="fw-buttons">
+                    <button class="fw-btn" data-fb-yes aria-label="Yes, this solved it">👍</button>
+                    <button class="fw-btn" data-fb-no aria-label="No, I need more help">👎</button>
+                  </div>
+                </div>
+              </div>
+              <p>Click <strong>Create Requirement</strong>, pick your Application, Category, and Module, then select a Component and click <strong>Proceed</strong> to open Canvas and start editing.</p>
+            </div>
+
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>New to Knowledge Base entries? Read <a href="what-is.html"><strong>What is a Knowledge Base Entry?</strong></a> for a product overview, examples, and tips.</span>
+            </div>
+
+            <h2 id="overview">Overview</h2>
+            <p>This walkthrough creates a new Knowledge Base entry end-to-end — from selecting the Application, Category, Module, and Component to publishing edits from Canvas.</p>
+
+            <div class="tier-label">How To — Tier 2 — Walkthrough (~60 seconds)</div>
+            <h2 id="steps">Step-by-Step Instructions</h2>
+            <ol>
+              <li>User logs in to Insights Studio with a valid AD ID and lands on the Home Page.</li>
+              <li>User clicks on the <strong>'Create Requirement'</strong> CTA.</li>
+              <li>This opens a modal for Application-Category-Module selection.
+                <div class="mockup-screenshot">
+                  <div class="mockup-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">insightsstudio.solv.app/create-requirement</span></div>
+                  <div class="mockup-body">
+                    <div class="mockup-label">Application</div>
+                    <div class="mockup-row"><div class="mockup-field">Select an application ▾</div></div>
+                    <div class="mockup-label">Category</div>
+                    <div class="mockup-row"><div class="mockup-field">Select a category ▾</div></div>
+                    <div class="mockup-row" style="justify-content:flex-end;"><div class="mockup-btn highlight">Proceed</div></div>
+                  </div>
+                  <div class="mockup-caption">Application → Category → Module selection modal, opened by "Create Requirement"</div>
+                </div>
+              </li>
+              <li>User selects a pre-defined application from the 'Applications' drop down.</li>
+              <li>User selects the applicable category from the 'Category' listing and moves to module selection.
+                <ul><li>If the category doesn't exist, the user selects <em>'category doesn't exist'</em> from the drop down — subsequent selections are disabled, and clicking Proceed takes the user to Canvas to add a new category, module, and component.</li></ul>
+              </li>
+              <li>User selects the applicable module from the 'Module' listing and moves to component selection.
+                <ul><li>If the module doesn't exist, the user selects <em>'module doesn't exist'</em> — subsequent component selection is disabled, and clicking Proceed takes the user to Canvas to add a new module and component.</li></ul>
+              </li>
+              <li>User selects a component and clicks <strong>'Proceed'</strong>. This loads the existing KB in Canvas and the user can edit the knowledge base.
+                <ul><li>If the component doesn't exist, the user selects <em>'component doesn't exist'</em> and clicking Proceed takes the user to Canvas to create a new component.</li></ul>
+              </li>
+            </ol>
+
+            <div class="callout callout-warning">
+              <span class="callout-icon">⚠️</span>
+              <span>The Proceed CTA on the primary form is only enabled once all required fields (Application, Category, Module, Functional Component) are completed. All mandatory fields are marked with an asterisk (*).</span>
+            </div>
+
+            <h2 id="canvas">Working in Canvas</h2>
+            <p>Canvas is an AI-powered workspace styled like a ChatGPT interface, with the heading "Saksham" and three key icons: Chat History overlay, New Chat initiation, and Collapse/Expand for full canvas view. It loads existing KB and BRD templates in Markdown format when the application-category-module-component already exists, or displays a blank canvas if no KB is available.</p>
+
+            <div class="mockup-screenshot">
+              <div class="mockup-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">insightsstudio.solv.app/canvas</span></div>
+              <div class="mockup-body" style="display:flex; gap:14px;">
+                <div style="flex:1; border:1px solid var(--border-default); border-radius:8px; padding:12px; background:var(--n-0);">
+                  <div class="mockup-label">Saksham — Chat</div>
+                  <div style="height:8px; width:80%; background:var(--n-100); border-radius:4px; margin-bottom:6px;"></div>
+                  <div style="height:8px; width:60%; background:var(--n-100); border-radius:4px;"></div>
+                </div>
+                <div style="flex:1.4; border:1px solid var(--border-default); border-radius:8px; padding:12px; background:var(--n-0);">
+                  <div class="mockup-label">Markdown Editor</div>
+                  <div style="height:8px; width:95%; background:var(--n-100); border-radius:4px; margin-bottom:6px;"></div>
+                  <div style="height:8px; width:70%; background:var(--n-100); border-radius:4px; margin-bottom:6px;"></div>
+                  <div style="height:8px; width:85%; background:var(--n-100); border-radius:4px;"></div>
+                </div>
+              </div>
+              <div class="mockup-caption">Canvas: chat on the left, live Markdown KB/BRD editor on the right</div>
+            </div>
+
+            <ul>
+              <li>Draft and edit KB entries with LLM support; impacted components are identified automatically.</li>
+              <li>Basic text formatting (font, size, bold, italic, underline) plus bullet points, numbered lists, and alignment controls.</li>
+              <li>Copy-paste and raw Markdown view; search within the document and comments.</li>
+              <li>Autosave functionality prevents data loss, with real-time sync between chat and editor at under 1 second latency.</li>
+            </ul>
+
+            <div class="embedded-faq" style="margin:28px 0;">
+              <div class="faq-item">
+                <button class="faq-q">What happens when I submit from Canvas? <span class="chev">▾</span></button>
+                <div class="faq-a">Submission triggers user story creation in Azure DevOps for W0 workflow, or routes to the approval workflow for non-W0 workflows. The Knowledge Base itself is updated only once the user story goes Live.</div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="role-adjacency-accordion" data-accordion>
+            <button class="ra-header" aria-expanded="false">Admin Troubleshooting: Role &amp; Permission Errors <span class="chev" aria-hidden="true">▾</span></button>
+            <div class="ra-panel">
+              <div class="ra-panel-inner">
+                <p>Only users with the <strong>Creator</strong> role can create or edit Knowledge Base entries. Requestors can initiate change requests; Approvers review and approve them. If a teammate can't see the "Create Requirement" CTA, check their role below.</p>
+                <table class="diagnostic-table">
+                  <thead><tr><th>Action</th><th>Required Role</th><th>Fix</th></tr></thead>
+                  <tbody>
+                    <tr><td>Create / edit a KB entry</td><td>Creator</td><td><strong>Ask a Tenant Admin to assign the Creator role in Account &amp; Preferences → Team &amp; Governance.</strong></td></tr>
+                    <tr><td>Submit a change request</td><td>Requestor</td><td><strong>Default role for all logged-in users — no action needed.</strong></td></tr>
+                    <tr><td>Approve a change request</td><td>Approver</td><td><strong>Ask a Tenant Admin to add the Approver role for the relevant module.</strong></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback-widget" data-feedback-widget>
+            <div class="fw-question">Was this article helpful?</div>
+            <div class="fw-buttons">
+              <button class="fw-btn" data-fb-yes aria-label="Yes, helpful">👍</button>
+              <button class="fw-btn" data-fb-no aria-label="No, not helpful">👎</button>
+              <button class="btn btn-primary btn-s" data-fb-submit style="display:none; margin-left:8px;">Submit</button>
+            </div>
+            <div class="fw-comment">
+              <textarea placeholder="Tell us more (optional)"></textarea>
+              <p class="csat-note">A "No" is routed automatically to the Content Admin Console's review queue for rewrite.</p>
+            </div>
+            <div class="fw-thankyou">✓ Thanks for your feedback!</div>
+          </div>
+
+          <h3 class="heading-s" style="margin-bottom:14px;">Related Articles</h3>
+          <div class="related-row">
+            <a class="related-card" href="article.html"><div class="rc-tag">Insights Studio</div><div class="rc-title">How to Edit an Existing Knowledge Base</div></a>
+            <a class="related-card" href="article.html"><div class="rc-tag">Insights Studio</div><div class="rc-title">How to Create a Change Request</div></a>
+            <a class="related-card" href="article.html"><div class="rc-tag">Insights Studio</div><div class="rc-title">Adding New Category/Modules</div></a>
+          </div>
+
+          <div class="still-need-help">
+            <div>
+              <h4>Still need help?</h4>
+              <p>Get a response from our support team.</p>
+            </div>
+            <a href="../submit-ticket.html" class="btn btn-primary btn-m">Submit a Ticket</a>
+          </div>
+        </div>
+
+        <!-- Right: TOC -->
+        <aside class="toc-nav">
+          <div class="toc-title">On This Page</div>
+          <nav>
+            <a href="#quick-fix">Quick Fix</a>
+            <a href="#overview">Overview</a>
+            <a href="#steps">Step-by-Step Instructions</a>
+            <a href="#canvas">Working in Canvas</a>
+            <a href="#feedback">Was this helpful?</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="../index.html">Help Center Home</a><a href="../submit-ticket.html">Submit a Ticket</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+
+<div class="drawer-overlay" data-drawer-overlay></div>
+<div class="mobile-drawer" data-mobile-drawer>
+  <button data-close-drawer style="margin-bottom:16px;">✕ Close</button>
+  <a href="../index.html" class="back-link">← Back to Homepage</a>
+  <div class="tree-group"><div class="tree-parent active">Insights Studio</div></div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>

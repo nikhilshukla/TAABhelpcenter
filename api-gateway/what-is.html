@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What is a Rate Limit Policy? — Trust Gateway — Help Center</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="apigateway">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="../index.html" class="header-logo"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Trust Gateway help..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="../account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <div class="three-col">
+        <aside class="sidebar-nav">
+          <a href="../index.html" class="back-link">← Back to Homepage</a>
+          <nav>
+            <div class="tree-group"><a href="../reqease/index.html" class="tree-parent" style="display:block;">Insights Studio</a></div>
+            <div class="tree-group"><a href="../voice-studio/index.html" class="tree-parent" style="display:block;">Converse</a></div>
+            <div class="tree-group"><a href="../content-creation/index.html" class="tree-parent" style="display:block;">Content Studio</a></div>
+            <div class="tree-group">
+              <div class="tree-parent active">Trust Gateway</div>
+              <div class="tree-children">
+                <a href="index.html">Overview</a>
+                <a href="what-is.html" class="active">What is a Rate Limit Policy?</a>
+                <a href="article.html">Configuring Rate Limit Policies</a>
+              </div>
+            </div>
+          </nav>
+        </aside>
+
+        <div class="col-main" style="max-width:700px;">
+          <nav class="breadcrumb"><a href="../index.html">Help Center</a><span class="sep">/</span><a href="index.html">Trust Gateway</a><span class="sep">/</span><span class="current">What is a Rate Limit Policy?</span></nav>
+
+          <div class="article-masthead">
+            <div class="badge badge-brand" style="margin-bottom:12px;">Product Overview</div>
+            <h1 class="heading-xl">What is a Rate Limit Policy?</h1>
+          </div>
+
+          <div class="article-body">
+            <h2 id="what-is">What Is It</h2>
+            <p>A rate limit policy controls how many requests a client can make to your API within a given time window, protecting backend services from overload. Policies are attached to a route and enforced at a scope you choose — per API key, per IP, or globally.</p>
+
+            <h2 id="examples">Examples</h2>
+            <ul>
+              <li><strong>Public endpoint protection:</strong> A 100-requests-per-60-seconds policy on a public search endpoint prevents scraping bursts from degrading service for everyone else.</li>
+              <li><strong>Tiered usage plans:</strong> A stricter per-API-key limit on free-tier keys versus a higher limit on paid-tier keys enforces plan boundaries at the gateway.</li>
+              <li><strong>Global route ceiling:</strong> A global scope caps total throughput on a downstream service that has a hard capacity limit, regardless of how many distinct clients call it.</li>
+            </ul>
+
+            <h2 id="use-cases">Use Cases</h2>
+            <p>Use rate limiting to protect public-facing endpoints from abuse, or to enforce tiered usage limits across different API key plans.</p>
+
+            <h2 id="tips">Tips</h2>
+            <ul>
+              <li>If a client rotates API keys to dodge limits, switch enforcement scope from "per API key" to per IP or global.</li>
+              <li>Changes take effect within 1–2 minutes — wait before assuming a saved policy isn't working.</li>
+              <li>Notify integration partners before tightening a limit on a live route to avoid unexpected 429 errors.</li>
+            </ul>
+          </div>
+
+          <h3 class="heading-s" style="margin-bottom:14px;">Related How-To Guides</h3>
+          <div class="related-row">
+            <a class="related-card" href="article.html"><div class="rc-tag">Trust Gateway</div><div class="rc-title">Configuring Rate Limit Policies</div></a>
+            <a class="related-card" href="article.html"><div class="rc-tag">Trust Gateway</div><div class="rc-title">Managing API Keys</div></a>
+          </div>
+
+          <div class="still-need-help">
+            <div><h4>Still need help?</h4><p>Get a response from our support team.</p></div>
+            <a href="../submit-ticket.html" class="btn btn-primary btn-m">Submit a Ticket</a>
+          </div>
+        </div>
+
+        <aside class="toc-nav">
+          <div class="toc-title">On This Page</div>
+          <nav>
+            <a href="#what-is">What Is It</a>
+            <a href="#examples">Examples</a>
+            <a href="#use-cases">Use Cases</a>
+            <a href="#tips">Tips</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="../index.html">Help Center Home</a><a href="../submit-ticket.html">Submit a Ticket</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+
+<div class="drawer-overlay" data-drawer-overlay></div>
+<div class="mobile-drawer" data-mobile-drawer>
+  <button data-close-drawer style="margin-bottom:16px;">✕ Close</button>
+  <a href="../index.html" class="back-link">← Back to Homepage</a>
+  <div class="tree-group"><div class="tree-parent active">Trust Gateway</div></div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>

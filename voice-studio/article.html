@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Setting Up Your First Voice Bot — Help Center</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="voice">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="../index.html" class="header-logo"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Converse help..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="../account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <div class="three-col">
+        <aside class="sidebar-nav">
+          <a href="../index.html" class="back-link">← Back to Homepage</a>
+          <nav>
+            <div class="tree-group"><a href="../reqease/index.html" class="tree-parent" style="display:block;">Insights Studio</a></div>
+            <div class="tree-group">
+              <div class="tree-parent active">Converse</div>
+              <div class="tree-children"><a href="index.html">Overview</a><a href="what-is.html">What is a Voice Bot?</a><a href="article.html" class="active">Setting Up Your First Voice Bot</a></div>
+            </div>
+            <div class="tree-group"><a href="../content-creation/index.html" class="tree-parent" style="display:block;">Content Studio</a></div>
+            <div class="tree-group"><a href="../api-gateway/index.html" class="tree-parent" style="display:block;">Trust Gateway</a></div>
+          </nav>
+        </aside>
+
+        <div class="col-main" style="max-width:700px;">
+          <nav class="breadcrumb"><a href="../index.html">Help Center</a><span class="sep">/</span><a href="index.html">Converse</a><span class="sep">/</span><span class="current">Setting Up Your First Voice Bot</span></nav>
+
+          <div class="article-masthead">
+            <div class="efficacy-banner"><span aria-hidden="true">✓</span> This article helped 92% of users solve their issue</div>
+            <h1 class="heading-xl">Setting Up Your First Voice Bot</h1>
+          </div>
+
+          <div class="article-body">
+            <div class="quick-fix-block" id="quick-fix">
+              <div class="qf-header">
+                <div class="qf-label"><span aria-hidden="true">⚡</span> Quick Fix</div>
+                <div class="qf-feedback" data-feedback-widget>
+                  <span class="fw-question">Did this solve your issue?</span>
+                  <div class="fw-buttons">
+                    <button class="fw-btn" data-fb-yes aria-label="Yes, this solved it">👍</button>
+                    <button class="fw-btn" data-fb-no aria-label="No, I need more help">👎</button>
+                  </div>
+                </div>
+              </div>
+              <p>Click <strong>New Bot</strong>, pick a template, add a greeting node in the flow editor, test it in the console, then click <strong>Publish</strong>.</p>
+              <div class="mockup-gif">
+                <span class="gif-tag">10s LOOP</span>
+                <div class="gif-frame">
+                  <div class="gif-play" aria-hidden="true">▶</div>
+                  <div class="gif-caption">Demo: New Bot → template picker → flow editor → test console → Publish</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>New to voice bots? Read <a href="what-is.html"><strong>What is a Voice Bot?</strong></a> for a product overview, examples, and tips.</span>
+            </div>
+
+            <h2 id="overview">Overview</h2>
+            <p>This walkthrough creates your first voice bot end-to-end — from picking a template to configuring a basic conversation flow and publishing to a test line.</p>
+
+            <div class="tier-label">How To — Tier 2 — Walkthrough (~60 seconds)</div>
+            <h2 id="steps">Step-by-Step Instructions</h2>
+            <ol>
+              <li>From the Converse dashboard, click <strong>New Bot</strong>.</li>
+              <li>Choose a starting template — Blank, Support Triage, or Appointment Booking.</li>
+              <li>Name your bot and select a default language and voice profile.</li>
+              <li>Add your first conversation node in the flow editor and connect it to a greeting message.
+                <div class="mockup-screenshot">
+                  <div class="mockup-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">converse.solv.app/flow-editor</span></div>
+                  <div class="mockup-body">
+                    <div class="mockup-label">Flow Canvas</div>
+                    <div style="display:flex; align-items:center; gap:10px; margin:10px 0;">
+                      <div style="padding:8px 14px; border:2px solid var(--brand-500); border-radius:8px; font-size:12px; background:var(--n-0);">👋 Greeting Node</div>
+                      <div style="flex:0 0 24px; height:2px; background:var(--n-300);"></div>
+                      <div class="mockup-btn highlight" style="height:auto; padding:8px 14px;">+ Add Node</div>
+                    </div>
+                  </div>
+                  <div class="mockup-caption">Connecting a greeting message to your bot's first node</div>
+                </div>
+              </li>
+              <li>Use the test console to run a sample call before publishing.</li>
+              <li>Click <strong>Publish</strong> to make the bot live on your assigned test line.</li>
+            </ol>
+
+            <div class="callout callout-warning">
+              <span class="callout-icon">⚠️</span>
+              <span>Publishing overwrites the previous live version. Use "Save as Draft" if you want to keep testing before going live.</span>
+            </div>
+          </div>
+
+          <div class="role-adjacency-accordion" data-accordion>
+            <button class="ra-header" aria-expanded="false">Admin Troubleshooting: Bot Editor Access <span class="chev" aria-hidden="true">▾</span></button>
+            <div class="ra-panel">
+              <div class="ra-panel-inner">
+                <p>You'll need <strong>Bot Editor</strong> permissions to create a new bot. If the "New Bot" option isn't visible, a Tenant Admin needs to grant it.</p>
+                <table class="diagnostic-table">
+                  <thead><tr><th>Symptom</th><th>Root Cause</th><th>1-Click Fix</th></tr></thead>
+                  <tbody>
+                    <tr><td>"New Bot" button missing</td><td>Account lacks Bot Editor role</td><td><strong>Tenant Admin grants Bot Editor in Account &amp; Preferences → Team &amp; Governance.</strong></td></tr>
+                    <tr><td>"Publish" button disabled</td><td>Bot has unresolved flow validation errors</td><td><strong>Open the test console and resolve flagged nodes before publishing.</strong></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback-widget" data-feedback-widget>
+            <div class="fw-question">Was this article helpful?</div>
+            <div class="fw-buttons">
+              <button class="fw-btn" data-fb-yes aria-label="Yes, helpful">👍</button>
+              <button class="fw-btn" data-fb-no aria-label="No, not helpful">👎</button>
+              <button class="btn btn-primary btn-s" data-fb-submit style="display:none; margin-left:8px;">Submit</button>
+            </div>
+            <div class="fw-comment">
+              <textarea placeholder="Tell us more (optional)"></textarea>
+              <p class="csat-note">A "No" is routed automatically to the Content Admin Console's review queue for rewrite.</p>
+            </div>
+            <div class="fw-thankyou">✓ Thanks for your feedback!</div>
+          </div>
+
+          <h3 class="heading-s" style="margin-bottom:14px;">Related Articles</h3>
+          <div class="related-row">
+            <a class="related-card" href="article.html"><div class="rc-tag">Converse</div><div class="rc-title">Designing Conversation Flows</div></a>
+            <a class="related-card" href="article.html"><div class="rc-tag">Converse</div><div class="rc-title">Choosing a Voice Profile</div></a>
+          </div>
+
+          <div class="still-need-help">
+            <div><h4>Still need help?</h4><p>Get a response from our support team.</p></div>
+            <a href="../submit-ticket.html" class="btn btn-primary btn-m">Submit a Ticket</a>
+          </div>
+        </div>
+
+        <aside class="toc-nav">
+          <div class="toc-title">On This Page</div>
+          <nav>
+            <a href="#quick-fix">Quick Fix</a>
+            <a href="#overview">Overview</a>
+            <a href="#steps">Step-by-Step Instructions</a>
+            <a href="#feedback">Was this helpful?</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="../index.html">Help Center Home</a><a href="../submit-ticket.html">Submit a Ticket</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+
+<div class="drawer-overlay" data-drawer-overlay></div>
+<div class="mobile-drawer" data-mobile-drawer>
+  <button data-close-drawer style="margin-bottom:16px;">✕ Close</button>
+  <a href="../index.html" class="back-link">← Back to Homepage</a>
+  <div class="tree-group"><div class="tree-parent active">Converse</div></div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creating Your First Content Template — Help Center</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="app-shell" data-product="content">
+
+  <header class="global-header">
+    <div class="container">
+      <a href="../index.html" class="header-logo"><span class="logo-dot">S</span><span>Solv Help Center</span></a>
+      <div class="header-search"><input type="search" placeholder="Search Content Studio help..." data-hc-search><span class="search-icon">🔍︎</span><div class="header-suggest" data-suggest-box></div></div>
+      <div class="header-right">
+        <button class="hamburger-btn icon-btn" data-hamburger aria-label="Open menu">☰</button>
+        <div class="account-menu">
+          <button class="icon-btn" data-account-trigger><div class="avatar">RS</div></button>
+          <div class="account-dropdown" data-account-dropdown><a href="../account-preferences.html">Account &amp; Preferences</a><a href="#">Sign Out</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+    <div class="container">
+      <div class="three-col">
+        <aside class="sidebar-nav">
+          <a href="../index.html" class="back-link">← Back to Homepage</a>
+          <nav>
+            <div class="tree-group"><a href="../reqease/index.html" class="tree-parent" style="display:block;">Insights Studio</a></div>
+            <div class="tree-group"><a href="../voice-studio/index.html" class="tree-parent" style="display:block;">Converse</a></div>
+            <div class="tree-group">
+              <div class="tree-parent active">Content Studio</div>
+              <div class="tree-children"><a href="index.html">Overview</a><a href="what-is.html">What is a Content Template?</a><a href="article.html" class="active">Creating Your First Content Template</a></div>
+            </div>
+            <div class="tree-group"><a href="../api-gateway/index.html" class="tree-parent" style="display:block;">Trust Gateway</a></div>
+          </nav>
+        </aside>
+
+        <div class="col-main" style="max-width:700px;">
+          <nav class="breadcrumb"><a href="../index.html">Help Center</a><span class="sep">/</span><a href="index.html">Content Studio</a><span class="sep">/</span><span class="current">Creating Your First Content Template</span></nav>
+
+          <div class="article-masthead">
+            <div class="efficacy-banner"><span aria-hidden="true">✓</span> This article helped 89% of users solve their issue</div>
+            <h1 class="heading-xl">Creating Your First Content Template</h1>
+          </div>
+
+          <div class="article-body">
+            <div class="quick-fix-block" id="quick-fix">
+              <div class="qf-header">
+                <div class="qf-label"><span aria-hidden="true">⚡</span> Quick Fix</div>
+                <div class="qf-feedback" data-feedback-widget>
+                  <span class="fw-question">Did this solve your issue?</span>
+                  <div class="fw-buttons">
+                    <button class="fw-btn" data-fb-yes aria-label="Yes, this solved it">👍</button>
+                    <button class="fw-btn" data-fb-no aria-label="No, I need more help">👎</button>
+                  </div>
+                </div>
+              </div>
+              <p>Click <strong>New Template</strong>, choose a content type, define placeholder fields, apply a Brand Voice guideline, then save.</p>
+            </div>
+
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>New to templates? Read <a href="what-is.html"><strong>What is a Content Template?</strong></a> for a product overview, examples, and tips.</span>
+            </div>
+
+            <h2 id="overview">Overview</h2>
+            <p>This walkthrough creates a new content template end-to-end — from choosing a content type to applying a Brand Voice guideline and saving it for reuse.</p>
+
+            <div class="callout callout-info">
+              <span class="callout-icon">ℹ️</span>
+              <span>Templates you create are private by default. Use "Share to Team" to make a template available to your whole workspace.</span>
+            </div>
+
+            <div class="tier-label">How To — Tier 2 — Walkthrough (~60 seconds)</div>
+            <h2 id="steps">Step-by-Step Instructions</h2>
+            <ol>
+              <li>From the Content Library, click <strong>New Template</strong>.</li>
+              <li>Choose a content type — Social Post, Email, or Product Description.
+                <div class="mockup-screenshot">
+                  <div class="mockup-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">contentstudio.solv.app/templates/new</span></div>
+                  <div class="mockup-body">
+                    <div class="mockup-label">Content Type</div>
+                    <div class="mockup-row">
+                      <div class="mockup-btn highlight" style="height:auto; padding:8px 14px;">Social Post</div>
+                      <div style="padding:8px 14px; border:1px solid var(--border-default); border-radius:var(--r-btn); font-size:12px; color:var(--text-secondary);">Email</div>
+                      <div style="padding:8px 14px; border:1px solid var(--border-default); border-radius:var(--r-btn); font-size:12px; color:var(--text-secondary);">Product Description</div>
+                    </div>
+                  </div>
+                  <div class="mockup-caption">Choosing a content type for a new template</div>
+                </div>
+              </li>
+              <li>Define placeholder fields (e.g. Product Name, Price, CTA Text).</li>
+              <li>Apply your Brand Voice guideline from the dropdown.</li>
+              <li>Save the template and optionally share it with your team.</li>
+            </ol>
+          </div>
+
+          <div class="feedback-widget" data-feedback-widget>
+            <div class="fw-question">Was this article helpful?</div>
+            <div class="fw-buttons">
+              <button class="fw-btn" data-fb-yes aria-label="Yes, helpful">👍</button>
+              <button class="fw-btn" data-fb-no aria-label="No, not helpful">👎</button>
+              <button class="btn btn-primary btn-s" data-fb-submit style="display:none; margin-left:8px;">Submit</button>
+            </div>
+            <div class="fw-comment">
+              <textarea placeholder="Tell us more (optional)"></textarea>
+              <p class="csat-note">A "No" is routed automatically to the Content Admin Console's review queue for rewrite.</p>
+            </div>
+            <div class="fw-thankyou">✓ Thanks for your feedback!</div>
+          </div>
+
+          <h3 class="heading-s" style="margin-bottom:14px;">Related Articles</h3>
+          <div class="related-row">
+            <a class="related-card" href="article.html"><div class="rc-tag">Content Studio</div><div class="rc-title">Setting Up Brand Voice Guidelines</div></a>
+            <a class="related-card" href="article.html"><div class="rc-tag">Content Studio</div><div class="rc-title">Exporting Content in Multiple Formats</div></a>
+          </div>
+
+          <div class="still-need-help">
+            <div><h4>Still need help?</h4><p>Get a response from our support team.</p></div>
+            <a href="../submit-ticket.html" class="btn btn-primary btn-m">Submit a Ticket</a>
+          </div>
+        </div>
+
+        <aside class="toc-nav">
+          <div class="toc-title">On This Page</div>
+          <nav>
+            <a href="#quick-fix">Quick Fix</a>
+            <a href="#overview">Overview</a>
+            <a href="#steps">Step-by-Step Instructions</a>
+            <a href="#feedback">Was this helpful?</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-links"><a href="../index.html">Help Center Home</a><a href="../submit-ticket.html">Submit a Ticket</a></div><p class="footer-bottom">© 2026 Bajaj Finance Limited — Solv Platform</p></div>
+  </footer>
+</div>
+
+<div class="drawer-overlay" data-drawer-overlay></div>
+<div class="mobile-drawer" data-mobile-drawer>
+  <button data-close-drawer style="margin-bottom:16px;">✕ Close</button>
+  <a href="../index.html" class="back-link">← Back to Homepage</a>
+  <div class="tree-group"><div class="tree-parent active">Content Studio</div></div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>
